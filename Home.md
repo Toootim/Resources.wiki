@@ -1,4 +1,4 @@
-<section dir="auto">
+<div dir="rtl">
 
 # ברוכות הבאות למסטודון!
 
@@ -129,5 +129,5 @@
 
 ממש נשמח לדעת מזה! הכי טוב הצעות לעריכה כאן, אם אתם יודעים לעשות את זה, או פשוט חיצרוץ אל <span dir="ltr">[@admin@tooot.im](https://tooot.im/@admin)</span>. תודה מראש!
 
-</section>
+</div>
 
