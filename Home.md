@@ -1,5 +1,4 @@
-<meta charset="utf-8">
-<section dir="rtl">
+<section dir="auto">
 
 # ברוכות הבאות למסטודון!
 
