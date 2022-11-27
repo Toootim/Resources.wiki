@@ -101,7 +101,6 @@
   <li><a href="https://fediverse.party/en/portal/servers/"> רשימה בתוך Fediverse Party </a>
   </li>
   <li><a href="https://joinfediverse.wiki/Local_instances/"> רשימה בתוך הויקי של joinfediverse</a>
-
   </li>
 </ul>
 
@@ -125,7 +124,8 @@
   <li><a href="https://fedi.tips/mastodon-and-the-fediverse-beginners-start-here/">   (העמוד למתחילים ב) Fedi.Tips</a></li>
   <li><a href="https://github.com/joyeusenoelle/GuideToMastodon/"> המדריך של joyeusenoelle </a></li>
   <li><a href="https://joinfediverse.wiki/Category:Beginners_guide">Category:Beginners guide בתוך הויקי של joinfediverse</a></li>
-<li><a href="https://fedi.guide/">Fediverse Guide</a>
+  <li><a href="https://fedi.guide/">Fediverse Guide</a></li>
+  <li><a href="https://youtu.be/KhNsUhkq9-w">סדנת המתחילים של יובל טליה</a> (אחת משלנו!) ביוטיוב
   </li>
 </ul>
   
@@ -133,5 +133,10 @@
 
 ממש נשמח לדעת מזה! הכי טוב הצעות לעריכה כאן, אם אתם יודעים לעשות את זה, או פשוט חיצרוץ אל <span dir="ltr">[@admin@tooot.im](https://tooot.im/@admin)</span>. תודה מראש!
 
+
+## רשיון
+
+כללי קהילה אלו מפורסמים תחת רישיון Creative Commons ייחוס-לא מסחרי-שיתוף זהה 4.0
+[https://creativecommons.org/licenses/by-nc-sa/4.0/](https://creativecommons.org/licenses/by-nc-sa/4.0/)
 </div>
 
