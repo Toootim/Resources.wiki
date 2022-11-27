@@ -136,7 +136,7 @@
 
 ## רשיון
 
-כללי קהילה אלו מפורסמים תחת רישיון Creative Commons ייחוס-לא מסחרי-שיתוף זהה 4.0
+מדריך זה מפורסם תחת רישיון Creative Commons ייחוס-לא מסחרי-שיתוף זהה 4.0
 [https://creativecommons.org/licenses/by-nc-sa/4.0/](https://creativecommons.org/licenses/by-nc-sa/4.0/)
 </div>
 
