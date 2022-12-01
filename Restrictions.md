@@ -1,1 +1,1 @@
-<https://raw.githubusercontent.com/Toootim/Resources/main/info/Tooot.imRestrictions.html>
+<https://github.com/Toootim/Resources/blob/3b4fa6307aa4214fd3300d49f2a289202ce4e71f/info/Tooot.imRestrictions.html>
