@@ -1,1 +1,1 @@
-<https://htmlpreview.github.io/?https://github.com/Toootim/Resources/blob/main/info/Tooot.imRestrictions.html>
+<https://raw.githack.com/Toootim/Resources/main/info/Tooot.imRestrictions.html>
