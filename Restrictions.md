@@ -1,1 +1,1 @@
-<https://github.dev/Toootim/Resources/blob/main/info/Tooot.imRestrictions.html#L1>
+<https://github.com/Toootim/Resources/blob/main/info/Tooot.imRestrictions.html#L1>
