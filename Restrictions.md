@@ -1,0 +1,1 @@
+<https://raw.githubusercontent.com/Toootim/Resources/main/info/Tooot.imRestrictions.html>
