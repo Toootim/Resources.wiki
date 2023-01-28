@@ -1,11 +1,7 @@
-<https://raw.githack.com/Toootim/Resources/main/info/Tooot.imRestrictions.html>
-
 # Interactive
 
 
-
-<a href="Toootim/Resources/info/Tooot.im rtoot instance and emoji report.html">Restrictions & Emoji List</a>
-
+[The Interactive List](https://raw.githack.com/Toootim/Resources/7a350f607f6c1e9fceacf6e1c2cfeb9e66342652/info/Tooot.im%20rtoot%20instance%20and%20emoji%20report.html)
 
 
 # Non Interactive
