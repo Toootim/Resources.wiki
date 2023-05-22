@@ -1,22 +1,8 @@
-# Interactive
-
-
-[The Interactive List](https://rawcdn.githack.com/Toootim/Resources/771c70a7b6445bad03d40b3f51988cf8c45747b2/info/Tooot.im%20rtoot%20instance%20and%20emoji%20report.html)
-
-You can find the code in [here](../../info/)
-
-or  in [here](https://github.com/Toootim/Resources/info/)
-
-# Non Interactive
-
-Tooot.im Federation Restrictions
-================
+# Tooot.im Federation Restrictions
 aRubes@tooot.im
-2023-02-12
+2023-05-22
 
-### Federation Restrictions
-
-<div class="kable-table">
+## Federation Restrictions
 
 | domain                                    | severity | comment                                                                                                                                                   |
 |:------------------------------------------|:---------|:----------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -24,13 +10,16 @@ aRubes@tooot.im
 | amala.schwartzwelt.xyz                    | silence  | Antisemitism                                                                                                                                              |
 | brighteon.social                          | silence  | Racism, homophobia, climate denial, plague advocacy                                                                                                       |
 | bylines.social                            | silence  | Okay with transphobia                                                                                                                                     |
+| clubcyberia.co                            | silence  | misogyny, racism, transphobia                                                                                                                             |
 | community.cockworshipper.com              | silence  | no CWs on porn                                                                                                                                            |
 | detro\*\*\*\*\*\*\*\*\*\*.com             | silence  | Continuously allowing explicit Nazism, Homophobia and Racism                                                                                              |
 | deve***.***.com                           | silence  |                                                                                                                                                           |
 | eveningzoo.club                           | silence  |                                                                                                                                                           |
+| iddqd.social                              | silence  | Racism                                                                                                                                                    |
 | jabb.in                                   | silence  |                                                                                                                                                           |
 | liberdon.com                              | silence  |                                                                                                                                                           |
-| mugicha.club                              | silence  | Racism                                                                                                                                                    |
+| mastodon.world                            | silence  |                                                                                                                                                           |
+| mostr.pub                                 | silence  | Unmoderated nostr bridge                                                                                                                                  |
 | newjack.city                              | silence  |                                                                                                                                                           |
 | newsie.social                             | silence  | chill with transphobia                                                                                                                                    |
 | nukem.biz                                 | silence  | Racism                                                                                                                                                    |
@@ -41,10 +30,13 @@ aRubes@tooot.im
 | pleroma.elementality.org                  | silence  | Transphobia                                                                                                                                               |
 | pleroma.tuxcrafting.cf                    | silence  | NA                                                                                                                                                        |
 | pp.logografos.com                         | silence  | Racism, homophobia                                                                                                                                        |
+| probablyfreespeech.com                    | silence  | freezpeach directly related to freespeechextremist.com                                                                                                    |
 | rcsocial.net                              | silence  | Admin equates acceptance of non-conforming genders to Satanism and icites for violence against people who accept                                          |
 | republic.red                              | silence  | Admin spreads legit COVID19 research while misrepresenting its conclusions and omitting later research                                                    |
 | satania.space                             | silence  | NA                                                                                                                                                        |
+| seal.cafe                                 | silence  | Generic hate site                                                                                                                                         |
 | short\*\*\*\*\*\*\*n.ch                   | silence  | Child porn (animated), Trans bullies, death threats, antisemitism                                                                                         |
+| silliness.observer                        | silence  | All kinds of hate speech by admin                                                                                                                         |
 | sinblr.com                                | silence  | NA                                                                                                                                                        |
 | social.dev-wiki.de                        | silence  | allows dissemination of neo-nazi propoganda                                                                                                               |
 | social.jacksgloryhole.com                 | silence  | Unmarked lewd photo in admin profile banner and other posts                                                                                               |
@@ -52,6 +44,7 @@ aRubes@tooot.im
 | social.targaryen.house                    | silence  |                                                                                                                                                           |
 | squid.kids                                | silence  | Nazism, white supremacy, transphobia                                                                                                                      |
 | thebased.club                             | silence  | Racism, transphobia                                                                                                                                       |
+| toot.pt                                   | silence  | Racism                                                                                                                                                    |
 | weeb.academy                              | silence  | NA                                                                                                                                                        |
 | www.banepo.st                             | silence  | racism, homophobia                                                                                                                                        |
 | \*.activitypub-troll.cf                   | suspend  |                                                                                                                                                           |
@@ -64,9 +57,12 @@ aRubes@tooot.im
 | ba*.*t                                    | suspend  | Antisemitism                                                                                                                                              |
 | baraag.net                                | suspend  | Child porn including child rape porn                                                                                                                      |
 | beefyboys.win                             | suspend  | Admin super racist, homophobe, transphobe, and antisemite and proud of it                                                                                 |
+| brea\*\*\*\*\*\*.\*lub                    | suspend  | Racists and Homophobe admins and a general lack of decency to humans                                                                                      |
 | cachapa.moe                               | suspend  | Antisemitism                                                                                                                                              |
 | calo\*\**.*lub                            | suspend  | homophobia, transphobia, Racism, promoting of harassment                                                                                                  |
 | chud\*\*\*\*.lol                          | suspend  | Transphobia                                                                                                                                               |
+| cybercriminal.eu                          | suspend  |                                                                                                                                                           |
+| djsumdog.com                              | suspend  | transphobia from admin                                                                                                                                    |
 | eatthebugs.social                         | suspend  | Antisemitism, harassment by Admin                                                                                                                         |
 | eeeeeeeee.eu                              | suspend  | too boring                                                                                                                                                |
 | eientei.org                               | suspend  | Antisemitism                                                                                                                                              |
@@ -86,6 +82,7 @@ aRubes@tooot.im
 | gameliberty.club                          | suspend  | Child porn                                                                                                                                                |
 | gege\*\*\*\*\*\*\*.tv                     | suspend  | hatred against minorities, including queer folks, immigrants with the “incorrect” skin color, etc.                                                        |
 | genderheretics.xyz                        | suspend  | hate speech against any sexuality or gender identification not approved by fascism, ablesim                                                               |
+| hellthread.church                         | suspend  | explicitely encourages harrasement                                                                                                                        |
 | hidam***.***\*\*\*ents                    | suspend  | Owner promotes openly Nazi users                                                                                                                          |
 | kiwifarms.cc                              | suspend  |                                                                                                                                                           |
 | kuro\*\*\*\*.moe                          | suspend  | Antisemitism                                                                                                                                              |
@@ -94,6 +91,7 @@ aRubes@tooot.im
 | mastinator.com                            | suspend  | data privacy issues                                                                                                                                       |
 | mastodon.cf                               | suspend  | Child porn                                                                                                                                                |
 | merovingian.club                          | suspend  | a bunch of “redpilled” rightwingers                                                                                                                       |
+| mugicha.club                              | suspend  | Racism, hate speech                                                                                                                                       |
 | neckbeard.xyz                             | suspend  | Child porn                                                                                                                                                |
 | noagendasocial.com                        | suspend  | Organized harassment                                                                                                                                      |
 | obo.sh                                    | suspend  | Child porn                                                                                                                                                |
@@ -111,7 +109,7 @@ aRubes@tooot.im
 | raki.social                               | suspend  |                                                                                                                                                           |
 | rodent.life                               | suspend  | Drawn depiction of children rape (promoted by the Admin no less)                                                                                          |
 | rojogato.com                              | suspend  | Run of the mill “free speech” instance: rampant misogyny, racism, homophobia etc.                                                                         |
-| rot.gives                                 | suspend  | Nazi iconography                                                                                                                                          |
+| rot.gives                                 | suspend  | Nazi iconography, inciting murder of trans                                                                                                                |
 | ryona.agency                              | suspend  | Antisemitism, Harrasment of Trans people by admin                                                                                                         |
 | skinheads.network                         | suspend  | it’s in the domain name                                                                                                                                   |
 | sleepy.cafe                               | suspend  | blatant racism, anti-Semitism, Russian prop                                                                                                               |
@@ -121,6 +119,7 @@ aRubes@tooot.im
 | social.hendrixgames.com                   | suspend  | promoting disinformation                                                                                                                                  |
 | spinster.xyz                              | suspend  |                                                                                                                                                           |
 | staging.kazar.ma                          | suspend  | Unauthorized search                                                                                                                                       |
+| stealthward.xyz                           | suspend  | Search engine with no opt-out                                                                                                                             |
 | tnd.lol                                   | suspend  | Nazism, Homophobia, Antisemitism, incitement for suicide, incitement for mass murder                                                                      |
 | tube.4aem.com                             | suspend  | Hosts literal Nazis                                                                                                                                       |
 | tube.doctors4covidethics.org              | suspend  | COVID antivax conspirasistsm promoting misrepresentation of complete scientific literature                                                                |
@@ -132,5 +131,3 @@ aRubes@tooot.im
 | zztails.gay                               | suspend  | Co admins obsess about rape, ableism                                                                                                                      |
 | zztails.online                            | suspend  | Co admins obsess about rape, ableism                                                                                                                      |
 | zztails.wtf                               | suspend  | Co admins obsess about rape, ableism                                                                                                                      |
-
-</div>
