@@ -1,5 +1,7 @@
 Welcome to the Resources wiki!
+
 ברוכות הבאות לויקי שלנו !
+
 #Documents
 
 ## Hebrew Documents:
@@ -10,9 +12,11 @@ Welcome to the Resources wiki!
 
 ## English Documents
 
+[docs directory](info)
 [Local Emojis](https://github.com/Toootim/Resources/wiki/Toootim-emoji-report-GFM)
 
-[Local Emojis - html](https://github.com/Toootim/Resources/wiki/Tooot.im_emoji_report.html)
+[Local Emojis - html](https://github.com/Toootim/Resources/blob/main/info/Tooot.im%20Emoji%20report%20html.html)
+[Local Emojis - html](info/Tooot.im Emoji report html.html)
 
 # Links
 [תרמו לנו](https://www.patreon.com/toootim)
