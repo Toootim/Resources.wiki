@@ -1,6 +1,6 @@
 # Tooot.im Federation Restrictions
 aRubes@tooot.im
-2023-05-22
+2023-05-28
 
 ## Federation Restrictions
 
@@ -54,8 +54,10 @@ aRubes@tooot.im
 | 1611.social                               | suspend  | declares its own Homophobia, extreme religious intolerance, admin is openly antisemite                                                                    |
 | 2a06:98c0:3600::103                       | suspend  | Unidentified Scraping Activity                                                                                                                            |
 | aethy.com                                 | suspend  | Child porn                                                                                                                                                |
+| annihilation.social                       | suspend  | extreme homophobia                                                                                                                                        |
 | ba*.*t                                    | suspend  | Antisemitism                                                                                                                                              |
 | baraag.net                                | suspend  | Child porn including child rape porn                                                                                                                      |
+| bassam.social                             | suspend  | Professing Queerphobia                                                                                                                                    |
 | beefyboys.win                             | suspend  | Admin super racist, homophobe, transphobe, and antisemite and proud of it                                                                                 |
 | brea\*\*\*\*\*\*.\*lub                    | suspend  | Racists and Homophobe admins and a general lack of decency to humans                                                                                      |
 | cachapa.moe                               | suspend  | Antisemitism                                                                                                                                              |
@@ -103,6 +105,7 @@ aRubes@tooot.im
 | poa.st                                    | suspend  | Antisemitism                                                                                                                                              |
 | poster.place                              | suspend  | Admin boosts Nazi content, also other vomit-worthy shit                                                                                                   |
 | postin*.*\*\*\*\*\*\*.rocks               | suspend  | Owner identifies as a Nazi (uses the Sonnenrad symbol)                                                                                                    |
+| pouque.net                                | suspend  | Nazis                                                                                                                                                     |
 | pp.d\*\*\*\*\*\*\*.xyz                    | suspend  | Admin promotes murder of women                                                                                                                            |
 | prude.party                               | suspend  | Admin super racist, homophobe, transphobe, and antisemite and proud of it                                                                                 |
 | qot*.*rg                                  | suspend  | light-hearted approach towards racism and fascism                                                                                                         |
