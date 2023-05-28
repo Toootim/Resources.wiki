@@ -22,7 +22,7 @@ Welcome to the Resources wiki!
 
 ## English Documents
 
-[docs directory](./docs)
+[docs directory](./Toootim/Resources/docs/)
 
 ### From the Wiki
 
@@ -31,7 +31,7 @@ Welcome to the Resources wiki!
 [Local Emojis](Toootim-emoji-report-GFM)
 
 ### From our Pages
-Static report on our local [Federation Restrictions and emoji](../Toootim/Resources/docs/Tooot.im report.html)
+Static report on our local [Federation Restrictions and emoji](./Toootim/Resources/docs/Tooot.im report.html)
 
 # Links
 
