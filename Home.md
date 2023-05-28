@@ -31,7 +31,7 @@ Welcome to the Resources wiki!
 [Local Emojis](Toootim-emoji-report-GFM)
 
 ### From our Pages
-Stattic report on our local [Federation Restrictions and emoji](/Resources/docs/Tooot.im report.html)
+Static report on our local [Federation Restrictions and emoji](../Toootim/Resources/docs/Tooot.im report.html)
 
 # Links
 
