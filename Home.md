@@ -6,6 +6,8 @@ Welcome to the Resources wiki!
 
 </div>
 
+Our Resources repository README. md file is [here](../)
+
 # Documents
 
 ## Hebrew Documents:
@@ -22,16 +24,18 @@ Welcome to the Resources wiki!
 
 ## English Documents
 
-[docs directory](../docs/)
+[docs directory](../tree/main/docs)
+
+### Static HTML Pages
+Static report on our local [Federation Restrictions and emoji](https://toootim.github.io/Resources/Tooot.im%20report.html)
+This is a searchable and sortable version !
 
 ### From the Wiki
+These reports are given in plain GFM format so they can more easily be copied
 
 [Federation Restrictions](Tooot.im-Federation-report-gfm#toootim-federation-restrictions)
 
-[Local Emojis](Toootim-emoji-report-GFM)
-
-### From our Pages
-Static report on our local [Federation Restrictions and emoji](../docs/Tooot.im report.html)
+[Locally installed Emoji](Toootim-emoji-report-GFM)
 
 # Links
 
