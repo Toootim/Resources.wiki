@@ -1,524 +1,528 @@
 # Tooot.im Local Emoji
 aRubes@tooot.im
-2023-05-28
+2023-05-29
 
 <div>
 
 > **Tip**
 >
-> Remember to add ‘:’, both before and after the shortcode. The shortcodes that appear here are in their indented use format.
+> Remember to add ‘:’, both
+> before and after the
+> shortcode. The shortcodes that
+> appear here are in their
+> indented use format.
 
 </div>
 
-| category                   | shortcode                     | url                                                                                              |
-|:---------------------------|:------------------------------|:-------------------------------------------------------------------------------------------------|
-| 420                        | :420:                         | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/012/682/original/39e863643678db2f.png) |
-| 420                        | :spliff:                      | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/099/523/original/7766d1ec09756832.png) |
-| Anger                      | :bund:                        | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/099/359/original/26692ec14e07e293.gif) |
-| Anger                      | :fuck_off:                    | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/099/527/original/bf0fe227ba0ef957.png) |
-| Anger                      | :fuckyeah:                    | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/099/528/original/d094b088555b71b3.png) |
-| Anger                      | :punchnazis:                  | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/033/794/original/6b5183ed6403c8ee.png) |
-| Animals                    | :Birdy:                       | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/128/527/original/18f4e5be0d64f757.png) |
-| Animals                    | :Dambo8:                      | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/102/254/original/3c2829c6fd49c1fc.png) |
-| Animals                    | :Srauka:                      | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/110/437/original/ee5288fa08f2b355.png) |
-| Animals                    | :fox_face:                    | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/110/479/original/f5af38de7e27fa16.png) |
-| Animals                    | :gnu:                         | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/108/272/original/053a7c59340a1875.png) |
-| Animals                    | :kfisher:                     | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/129/082/original/5d5979a2c9aee5cb.png) |
-| Animals                    | :ohgod_ohfuck:                | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/052/389/original/5c6f213071277c46.png) |
-| Animals                    | :red_panda:                   | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/099/538/original/f7fc9f46cd928e81.png) |
-| Blue                       | :blob_raccoon_blueheart:      | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/137/859/original/816720d206214cec.png) |
-| Blue                       | :blobcatblue:                 | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/137/855/original/da3a260548b9b854.png) |
-| Blue                       | :blobcatbluecoffee:           | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/137/853/original/db5500eff2496155.png) |
-| Blue                       | :blobcatblueegg:              | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/137/866/original/ef7d9f0bdea7461b.png) |
-| Blue                       | :blue:                        | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/137/862/original/967997465d7acec7.png) |
-| Blue                       | :blue_fishthink:              | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/137/852/original/33f2168a48e88ee8.png) |
-| Blue                       | :blue_heart_broken:           | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/137/860/original/81591dcfede4bc18.png) |
-| Blue                       | :blue_jay:                    | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/137/857/original/eb23bc79e457bc62.png) |
-| Blue                       | :bluejay:                     | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/137/858/original/c3eef57bfe89015d.png) |
-| Blue                       | :bluetooth:                   | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/137/864/original/4ca5b8b4845d8a4c.png) |
-| Blue                       | :fire_blue:                   | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/137/854/original/b5906a5d3dbdcd74.png) |
-| Blue                       | :ms_crt_blue_screen:          | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/137/856/original/64f6afef2ec21236.png) |
-| Blue                       | :pixel_heart_blue:            | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/137/861/original/2950ea4d2ad04784.png) |
-| Blue                       | :tttr_blue:                   | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/137/863/original/12e278912a2dff0c.png) |
-| Blue                       | :verified_blue:               | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/137/865/original/ec8e479d3e96874a.png) |
-| Bunnies                    | :sticker_abunhdhop:           | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/100/208/original/adcf0f3852ec3403.png) |
-| Bunnies                    | :sticker_bun:                 | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/100/203/original/6c14ea7165184015.png) |
-| Bunnies                    | :sticker_bunhd:               | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/100/204/original/c2163418aa44036f.png) |
-| Cartoons                   | :MarvinPA:                    | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/128/297/original/e3821dad651bc517.png) |
-| Cartoons                   | :SBdotMatrix:                 | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/128/296/original/1a12f7a8c5df4084.gif) |
-| Cartoons                   | :Taz:                         | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/110/448/original/5c0ea71e0455304a.png) |
-| Cartoons                   | :heartGrogu:                  | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/128/284/original/b2cb9ba4bb4e2d84.gif) |
-| Cartoons                   | :morty:                       | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/052/384/original/13297dc3a72ceef0.png) |
-| Cartoons                   | :oh_no:                       | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/052/385/original/457efee5d3b08d3a.png) |
-| Cartoons                   | :shay:                        | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/129/341/original/c42acf7e5de4f66b.png) |
-| Cartoons                   | :slime:                       | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/099/539/original/92f5685abcfcf223.png) |
-| Cartoons                   | :starsGrogu:                  | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/128/275/original/fccef1186dff0e60.gif) |
-| Cartoons                   | :stepR2D2:                    | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/128/285/original/8d94c5af6decd776.gif) |
-| Cartoons                   | :unsure_fry:                  | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/052/392/original/3af11a769cf11a2f.png) |
-| Cats                       | :Buki:                        | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/128/293/original/c2da723899696ee2.png) |
-| Cats                       | :Buki2:                       | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/131/024/original/8476eff85b5466bd.png) |
-| Cats                       | :Lychee:                      | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/135/045/original/2b4d16ee65039964.png) |
-| Cats                       | :LycheeSleeps:                | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/101/170/original/7dec2fd2c5c3045f.png) |
-| Cats                       | :PussInBoots:                 | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/110/532/original/0b85eea60f658397.png) |
-| Cats                       | :QueerCat_Trans:              | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/101/122/original/365dc3cc3eae11de.png) |
-| Cats                       | :Timmy:                       | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/128/295/original/d0a96cea84b36507.png) |
-| Cats                       | :Timmy2:                      | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/131/023/original/79309c41105091f7.png) |
-| Cats                       | :ablobcatattention:           | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/097/744/original/757eef28dd85966c.png) |
-| Cats                       | :blackcat:                    | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/022/891/original/2f1b866faab4573e.png) |
-| Cats                       | :catHat:                      | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/101/873/original/5249885dbc6284f7.gif) |
-| Cats                       | :catW:                        | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/110/474/original/094f40786a6c9eea.png) |
-| Cats                       | :shlomz:                      | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/129/083/original/262e79cd260ea512.png) |
-| Cats                       | :sticker_catroll:             | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/100/206/original/b3e5af82ccbaa9be.gif) |
-| Cats                       | :zC:                          | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/135/048/original/b7a5011c9496ba86.png) |
-| Diamonds                   | :diamond_bl:                  | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/137/796/original/4b7ec8835cd33971.png) |
-| Diamonds                   | :minecraft_diamond:           | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/137/798/original/133c1902294293f5.png) |
-| Diamonds                   | :rainbow_diamond:             | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/137/797/original/47477ff51c6d6b6d.png) |
-| Diamonds                   | :stardew_diamond:             | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/137/793/original/bfcd4c675464e37e.png) |
-| Dogs                       | :Dylan:                       | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/112/761/original/30870e18a580a79b.png) |
-| Dogs                       | :HeDog:                       | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/110/461/original/d6baea28e048cf24.png) |
-| Dogs                       | :PurpleDog:                   | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/101/814/original/610d42181e791c76.png) |
-| Dogs                       | :RoniMorDog1:                 | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/110/187/original/db6504cd07ca2312.png) |
-| Dogs                       | :RoniMorDog2:                 | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/110/188/original/94cc3df65be34760.png) |
-| Dogs                       | :Tolaat:                      | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/102/706/original/ac1058304453c815.png) |
-| Dogs                       | :only_throw:                  | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/052/388/original/894c371f15671055.png) |
-| Dogs                       | :pDog:                        | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/102/441/original/1b746544239e842d.png) |
-| Dogs                       | :rDylan:                      | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/112/763/original/169249f45c294b69.png) |
-| Faces & Emotions           | :happyBlueFreezing:           | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/128/303/original/4972490a296827f4.png) |
-| Flatart: Valentine’s Day   | :Bulb_Heart:                  | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/097/676/original/b677c70417ae76f3.png) |
-| Flatart: Valentine’s Day   | :heart_baloon:                | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/097/682/original/8e21656b670df0c4.png) |
-| Flatart: Valentine’s Day   | :heart_broken:                | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/097/683/original/b51ee515a80f0ed9.png) |
-| Flatart: Valentine’s Day   | :heart_face_smile:            | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/097/679/original/25131487a3c5a76d.png) |
-| Flatart: Valentine’s Day   | :heart_glasses:               | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/097/678/original/c6f4433d0d9af8dc.png) |
-| Flatart: Valentine’s Day   | :heart_hand:                  | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/097/677/original/733d27b6ffcfc821.png) |
-| Flatart: Valentine’s Day   | :love_chat:                   | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/097/681/original/c34ba438e8701828.png) |
-| Flatart: Valentine’s Day   | :love_flower:                 | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/097/680/original/7b7189e848f04302.png) |
-| Food                       | :coffee_clink:                | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/100/174/original/b04fc6e10288791d.png) |
-| General: Fediverse         | :Fedi_Green:                  | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/095/100/original/29a4282430540282.png) |
-| General: Fediverse         | :activityPub:                 | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/095/115/original/ef462d118ba72b6a.png) |
-| General: Fediverse         | :bookwyrm:                    | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/095/113/original/ebaac047a5e0d8a2.png) |
-| General: Fediverse         | :boostRequest:                | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/095/128/original/71ce60f069a57c80.png) |
-| General: Fediverse         | :boost_no:                    | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/025/545/original/11bf9d99ef37d938.png) |
-| General: Fediverse         | :boost_ok:                    | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/022/892/original/c8e1c7376916415d.png) |
-| General: Fediverse         | :calckey:                     | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/134/308/original/d4154514de159d96.png) |
-| General: Fediverse         | :diaspora:                    | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/095/111/original/fa91f4073491b847.png) |
-| General: Fediverse         | :dont_at_me:                  | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/025/544/original/22b9699ad819c11b.png) |
-| General: Fediverse         | :fedi:                        | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/095/108/original/67ac250e42f10c7e.png) |
-| General: Fediverse         | :fedisearch:                  | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/095/102/original/289539f4f33e9c65.png) |
-| General: Fediverse         | :fediverse:                   | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/095/107/original/e932e5f4082d8a82.png) |
-| General: Fediverse         | :fediverseShiny:              | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/095/101/original/230ab78bc59e935a.png) |
-| General: Fediverse         | :friendica:                   | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/095/114/original/2ae48c52ec29cb43.png) |
-| General: Fediverse         | :funkwhale:                   | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/095/109/original/7491d76faea089aa.png) |
-| General: Fediverse         | :gnusocial:                   | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/095/110/original/7566af9d9473f8a3.png) |
-| General: Fediverse         | :gotosocial:                  | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/095/112/original/8775efc2d5cd006f.png) |
-| General: Fediverse         | :keyoxide:                    | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/134/309/original/3fcaa88f519512d8.png) |
-| General: Fediverse         | :lemmy:                       | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/095/116/original/c87d6b20e5a87d71.png) |
-| General: Fediverse         | :misskey:                     | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/095/117/original/6246bf414233d524.png) |
-| General: Fediverse         | :mobilizon:                   | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/095/123/original/b2b3defd956d4ec5.png) |
-| General: Fediverse         | :ms_hash:                     | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/095/129/original/becb407f797e46e1.png) |
-| General: Fediverse         | :peertube:                    | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/095/118/original/98f7f91b42526a78.png) |
-| General: Fediverse         | :pixelfed:                    | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/095/119/original/90ccb818bb3dcfe4.png) |
-| General: Fediverse         | :pleroma:                     | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/095/120/original/54056bb0ee6adfaa.png) |
-| General: Fediverse         | :writefreely:                 | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/095/122/original/244ddcfa94bc3883.png) |
-| General: Mastodon          | :Logo_New:                    | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/095/098/original/11e2176e86322311.png) |
-| General: Mastodon          | :elephant_Sumatra:            | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/097/710/original/540495fb1933b6bd.png) |
-| General: Mastodon          | :elephant_Thiago_Silva:       | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/097/692/original/a7aef212c1f0f1db.png) |
-| General: Mastodon          | :elephant_Vector_Place:       | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/097/711/original/320cd4d3d770a3ce.png) |
-| General: Mastodon          | :genericmascot:               | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/095/096/original/dc353dfb8ace694e.png) |
-| General: Mastodon          | :hometown:                    | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/134/324/original/028dfef0728c908f.png) |
-| General: Mastodon          | :lgbt_mastodon:               | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/100/209/original/2c89e808806e93cf.png) |
-| General: Mastodon          | :mammoth:                     | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/097/693/original/a53f188d6a7b8edf.png) |
-| General: Mastodon          | :mastodon:                    | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/022/894/original/3ae6b24564dd048e.png) |
-| General: Mastodon          | :toot:                        | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/095/131/original/43c7384a3c5fbe35.png) |
-| Hearts                     | :AnHeart:                     | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/110/445/original/3fdf25a1ecdd76e4.png) |
-| Hearts                     | :RaHeart:                     | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/110/453/original/06e48077add3c143.png) |
-| Hearts                     | :heart_bi:                    | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/022/882/original/a09781ee5586f411.png) |
-| Hearts                     | :heart_gq:                    | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/022/883/original/c7f57305a2edb114.png) |
-| Hearts                     | :heart_nb:                    | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/052/387/original/6e511a2bfec226ae.png) |
-| Hearts                     | :heart_pan:                   | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/052/386/original/1122b7bffb4388dd.png) |
-| Hearts                     | :heart_pride:                 | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/022/885/original/22850375f7d60253.png) |
-| Hearts                     | :heart_trans:                 | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/022/884/original/e9dc8a079c727104.png) |
-| Holidays                   | :SantaHat:                    | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/103/499/original/418457c0c4afebdd.png) |
-| Holidays                   | :Yolka:                       | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/117/502/original/73fc7e97cec7412c.gif) |
-| Mastodon Apps              | :halcyon:                     | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/095/127/original/b49d7948aa784d27.png) |
-| Mastodon Apps              | :imast_ios:                   | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/095/125/original/782eea390341e137.png) |
-| Mastodon Apps              | :subwaytooter:                | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/095/124/original/a97079ee3366ce07.png) |
-| Mastodon Apps              | :thedesk:                     | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/095/126/original/374ade3f2d1d30cb.png) |
-| Mastodon Apps              | :tootle:                      | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/095/130/original/cbc19f23076a539f.png) |
-| Mastodon Apps              | :tusky:                       | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/095/121/original/e4a357564bbd806d.png) |
-| Memes                      | :Avia:                        | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/097/923/original/57ec47c4f0a6a746.png) |
-| Nature                     | :pRain:                       | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/112/477/original/abede97063c1c0c6.png) |
-| Nature                     | :purpleRain:                  | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/110/466/original/9da55e3746be0594.png) |
-| Nature                     | :vegan:                       | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/022/896/original/cdd7e793bc46868e.png) |
-| Oranges                    | :OrangeTea:                   | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/137/775/original/df025d5eb918d9b7.gif) |
-| Oranges                    | :among_us_orange_dance:       | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/137/773/original/e2fc6be1f71ab5b8.gif) |
-| Oranges                    | :gw2_catmander_orange:        | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/137/771/original/a5003aea1ad7b867.png) |
-| Oranges                    | :kurage_orange:               | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/137/776/original/4c79953c68d29d93.png) |
-| Oranges                    | :ms_orange_heart:             | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/137/778/original/9004aab0636df1f9.png) |
-| Oranges                    | :orangeverification:          | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/137/774/original/5ea98c65523c4be3.gif) |
-| Oranges                    | :portalorange:                | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/137/772/original/cd3086adcbbf8087.png) |
-| Oranges                    | :portalorangeparrot:          | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/137/777/original/b50aa1714e65452d.gif) |
-| People                     | :Leibo:                       | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/097/966/original/fcb63f3a82c26f6f.gif) |
-| People                     | :Me:                          | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/101/022/original/c13b5cd7ad1b1224.png) |
-| People                     | :Ziv:                         | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/102/450/original/0196bd139130bc44.png) |
-| People                     | :bfy:                         | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/102/231/original/0e1b2dc182ae7bed.png) |
-| People                     | :birdKiller:                  | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/101/745/original/40c0b53a400eb525.png) |
-| People                     | :donMac:                      | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/102/242/original/a21181a76948c82d.png) |
-| People                     | :gM:                          | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/110/492/original/4f324531b60ce99a.png) |
-| People                     | :marx:                        | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/012/685/original/975036640659373b.png) |
-| People                     | :marx_thinking:               | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/022/909/original/1200b5de1c3813d3.png) |
-| People                     | :rosa:                        | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/022/910/original/f1ef85f7d403b0b5.png) |
-| Purples                    | :2362_Flying_Hearts_Purple:   | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/137/767/original/15daaa23b08dd323.gif) |
-| Purples                    | :PurpleTea:                   | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/137/769/original/cb377351304a5d93.gif) |
-| Purples                    | :amongPurple:                 | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/137/762/original/9c3e9061b13f4ce5.png) |
-| Purples                    | :ms_purple_potion:            | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/137/756/original/8b3903e4be85ec02.png) |
-| Purples                    | :potency_crystal_purple:      | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/137/768/original/1eac05fae663e74b.png) |
-| Purples                    | :purple_blue_fire:            | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/137/759/original/de3facfcf70076ef.png) |
-| Purples                    | :purple_crystals:             | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/137/770/original/ac23e982d50fba6b.png) |
-| Purples                    | :purple_dragon:               | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/137/760/original/50c435ed291a39d1.png) |
-| Purples                    | :purple_fire:                 | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/137/758/original/2198f61ab20d033c.png) |
-| Purples                    | :purple_heart:                | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/137/755/original/d46ce722c3958a88.png) |
-| Purples                    | :purplecandle:                | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/137/761/original/9851139f7824f95e.png) |
-| Purples                    | :purplespark:                 | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/137/763/original/0c6b2e6c538712e8.png) |
-| Purples                    | :sparkles_purple:             | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/137/757/original/2b4995f0b2fa7dd6.png) |
-| Purples                    | :uwudancedarkpurple:          | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/137/764/original/599e571163d68499.gif) |
-| Purples                    | :uwudancepurple:              | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/137/765/original/ca318d3c9621b513.gif) |
-| Silhouettes                | :cgSilh:                      | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/128/301/original/93296252c155c2e1.gif) |
-| Sparkle                    | :\_gaysparkle:                | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/135/083/original/d880ffd01993b753.png) |
-| Sparkle                    | :black_sparkles:              | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/135/087/original/57e840189642c9ad.png) |
-| Sparkle                    | :black_sparkles_outline:      | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/135/081/original/bbeb6eb9834514ab.png) |
-| Sparkle                    | :black_sparkling_heart:       | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/135/065/original/414e0cbfe1e5d5f1.png) |
-| Sparkle                    | :black_sparkling_heart_black: | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/135/107/original/3ebebdd611aec5a8.png) |
-| Sparkle                    | :black_sparkling_heart_white: | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/135/058/original/dcbb84d53e4eaef9.png) |
-| Sparkle                    | :blobcatsparklyeyes:          | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/135/091/original/347dc403963d7b06.png) |
-| Sparkle                    | :drgn_sparkle:                | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/135/110/original/430b4ba2bfd45e3e.png) |
-| Sparkle                    | :gaysparkle:                  | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/135/060/original/855947b7223861fd.png) |
-| Sparkle                    | :heart_lesbiansparkle:        | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/135/090/original/e158cca03219499e.png) |
-| Sparkle                    | :heart_sparkles_bisexual:     | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/135/053/original/3ad16256587a82c8.png) |
-| Sparkle                    | :heart_sparkles_lesbian:      | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/135/108/original/8fb7ec12125508c3.png) |
-| Sparkle                    | :heart_sparkles_nonbinary:    | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/135/088/original/3a17be8c0d0b3018.png) |
-| Sparkle                    | :heart_sparkles_pride:        | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/135/069/original/4856297de3e5bddc.png) |
-| Sparkle                    | :heart_sparkles_trans:        | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/135/055/original/f51406000214f2fa.png) |
-| Sparkle                    | :lesbiansparkle:              | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/135/067/original/6c2aa74493c6a09a.gif) |
-| Sparkle                    | :moomin_sparkles:             | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/135/062/original/4c711bffb954bd06.png) |
-| Sparkle                    | :ms_sparkling_heart:          | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/135/093/original/bdb7e5101c5d28af.png) |
-| Sparkle                    | :party_sparkles:              | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/135/059/original/815d696dacb879db.png) |
-| Sparkle                    | :pinksparkles:                | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/135/082/original/178488d3a6d8517a.png) |
-| Sparkle                    | :purple_heart_sparkle:        | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/135/056/original/9b6fa8c05bb29816.png) |
-| Sparkle                    | :purple_sparkling_heart:      | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/135/050/original/178468be00122ba0.png) |
-| Sparkle                    | :rogerspark:                  | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/135/085/original/6f3b08ffa7a00993.png) |
-| Sparkle                    | :sparkles:                    | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/135/061/original/65b3de52295fdd22.png) |
-| Sparkle                    | :sparkles2:                   | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/135/084/original/1ed2369f44a6ec05.png) |
-| Sparkle                    | :sparkles_agender:            | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/135/080/original/0724cfb940c70a26.png) |
-| Sparkle                    | :sparkles_bi:                 | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/135/051/original/7f6d72306de943bb.png) |
-| Sparkle                    | :sparkles_blue:               | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/135/074/original/6fe393b3ca978530.png) |
-| Sparkle                    | :sparkles_cyan:               | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/135/075/original/5ad316ef84ac004c.png) |
-| Sparkle                    | :sparkles_dusk:               | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/135/096/original/decf7de915eefe2a.png) |
-| Sparkle                    | :sparkles_fiery:              | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/135/077/original/cc9ad0f59b1a1b67.png) |
-| Sparkle                    | :sparkles_green:              | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/135/076/original/ae0d2e07d9cf8ca5.png) |
-| Sparkle                    | :sparkles_indigo:             | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/135/073/original/5281d7561f5b3749.png) |
-| Sparkle                    | :sparkles_kblue:              | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/135/104/original/390b3dc9048d45fc.png) |
-| Sparkle                    | :sparkles_kgray:              | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/135/105/original/91238e447104008a.png) |
-| Sparkle                    | :sparkles_kgreen:             | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/135/101/original/febea6e62b5ec5e8.png) |
-| Sparkle                    | :sparkles_kirby:              | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/135/100/original/5cbb08e000bb896e.png) |
-| Sparkle                    | :sparkles_kred:               | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/135/102/original/080fdc3c033a0a4d.png) |
-| Sparkle                    | :sparkles_kyellow:            | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/135/103/original/be54e24286054ef5.png) |
-| Sparkle                    | :sparkles_light:              | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/135/072/original/3e502c26c57aa95e.png) |
-| Sparkle                    | :sparkles_midnight:           | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/135/094/original/ca4eb46e840b6e7a.png) |
-| Sparkle                    | :sparkles_nb:                 | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/135/089/original/66d489209ebca20a.png) |
-| Sparkle                    | :sparkles_orange:             | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/135/095/original/1bb17edf48d2343a.png) |
-| Sparkle                    | :sparkles_pan:                | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/135/054/original/24303ec5ecc077e4.png) |
-| Sparkle                    | :sparkles_pink:               | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/135/079/original/c237fdcab54c1154.png) |
-| Sparkle                    | :sparkles_red:                | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/135/078/original/cfc85dcd8e995fa0.png) |
-| Sparkle                    | :sparkles_retro:              | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/135/097/original/0f0892dd88c3bfdd.png) |
-| Sparkle                    | :sparkles_rgb:                | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/135/086/original/eea593eb7f95a07d.png) |
-| Sparkle                    | :sparkles_splatter:           | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/135/099/original/af7bfb5857166e8e.png) |
-| Sparkle                    | :sparkles_spoopy:             | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/135/098/original/8ecac3ac8d425018.png) |
-| Sparkle                    | :sparkles_trans:              | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/135/052/original/561349db713c7dd2.png) |
-| Sparkle                    | :sparkletrans:                | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/135/064/original/b8e970cc0864e1cd.png) |
-| Sparkle                    | :sparkling:                   | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/135/068/original/998b2d28c852817c.gif) |
-| Sparkle                    | :sparkling_heart_black_trans: | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/135/063/original/1a9ffe6b0bee71d0.png) |
-| Sparkle                    | :sparkling_stars:             | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/135/092/original/6ee152440ade49f9.gif) |
-| Sparkle                    | :sparkling_trans_heart:       | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/135/109/original/7d4801ac94407007.png) |
-| Sparkle                    | :transsparkle:                | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/135/066/original/d6b414805db05325.gif) |
-| Sparkle                    | :transsparkles:               | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/135/070/original/8c9b673d416e20a0.png) |
-| Sparkle                    | :vha_sparklestar:             | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/135/106/original/61ac010414b75ef7.png) |
-| Sparkle                    | :walmart_spark:               | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/135/057/original/dc3bbec37d9eb10c.png) |
-| Sport                      | :NBA:                         | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/101/777/original/227b88dea1226cb4.png) |
-| Stars                      | :LikeAStar:                   | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/137/787/original/9644876fc0ceb3e9.png) |
-| Stars                      | :Peleg:                       | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/102/235/original/d02ad608a8205da0.png) |
-| Stars                      | :\_stars:                     | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/137/785/original/0b6f74e42d8c10dc.png) |
-| Stars                      | :blackStarBlueEdge:           | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/102/162/original/b18611dfa564e48f.png) |
-| Stars                      | :bowie_stardust:              | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/137/780/original/1667a3448dcd8a2b.png) |
-| Stars                      | :cS:                          | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/102/473/original/544485263a046efa.gif) |
-| Stars                      | :empty_star:                  | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/137/781/original/b0bad47460dc0a1a.png) |
-| Stars                      | :goose_star:                  | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/137/789/original/9f815e593d40d215.png) |
-| Stars                      | :l_S:                         | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/135/046/original/1df777095a95d0ab.png) |
-| Stars                      | :pSt:                         | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/102/210/original/0d45d942f1ee81dc.png) |
-| Stars                      | :piS:                         | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/102/478/original/d1b71fd7ae3a92f3.png) |
-| Stars                      | :pink_moon_and_stars:         | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/137/792/original/d0c163062c0eb243.png) |
-| Stars                      | :rainbow_star:                | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/137/794/original/4a8dc5ce9479ed92.png) |
-| Stars                      | :redstar:                     | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/137/786/original/f45a13e2f6ceb11e.png) |
-| Stars                      | :sgStar:                      | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/102/203/original/e79ad654160ad681.png) |
-| Stars                      | :shiny_star:                  | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/137/782/original/bea5d1940e3a23b7.png) |
-| Stars                      | :shooting_star:               | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/099/537/original/b44807babd089c69.png) |
-| Stars                      | :slbStar:                     | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/102/166/original/4deedf336962ef58.png) |
-| Stars                      | :socialiststar:               | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/022/895/original/281726f37c506a67.png) |
-| Stars                      | :specialRedStar:              | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/102/157/original/a36c76c77d329909.png) |
-| Stars                      | :spuStar:                     | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/102/207/original/20f4a050093b632e.png) |
-| Stars                      | :starCat:                     | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/101/877/original/4d7f198e42008621.png) |
-| Stars                      | :star_empty:                  | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/137/790/original/127b6999e0351159.png) |
-| Stars                      | :star_solid:                  | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/137/784/original/a900d6d8909216e6.png) |
-| Stars                      | :stardewcat:                  | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/137/779/original/4a65390ca16c347e.png) |
-| Stars                      | :starfish:                    | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/137/783/original/8af1837c1d310c75.png) |
-| Stars                      | :think_starry_eyes:           | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/137/788/original/0be24bdfc5c4889a.png) |
-| Stars                      | :toootStar:                   | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/101/968/original/20e43a8b8da66c84.png) |
-| Stars                      | :veristar:                    | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/137/795/original/0bc1e4745346f48f.png) |
-| Stars                      | :vg_mario64_star:             | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/137/791/original/dda9ab55ab29d62d.gif) |
-| Stars                      | :zS:                          | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/135/047/original/2c16882994f4e2dd.png) |
-| Symbols                    | :AidsAwar:                    | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/110/432/original/238e391afde2a205.png) |
-| Symbols                    | :ColInf:                      | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/110/429/original/3d4a3c514e6a778e.png) |
-| Symbols                    | :Eternity:                    | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/102/429/original/584446f121ae691a.png) |
-| Symbols                    | :W_Wiz:                       | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/101/779/original/3bf9a5a5f650f493.png) |
-| Symbols                    | :cc:                          | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/108/273/original/c47173652a802ca9.png) |
-| Symbols                    | :commie:                      | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/022/906/original/6f4238f9fe3c856d.png) |
-| Symbols                    | :comrade:                     | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/022/881/original/587d500ae82372cb.png) |
-| Symbols                    | :criticalMass:                | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/128/287/original/b636ce878eac7e4f.png) |
-| Symbols                    | :duckduckgo:                  | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/113/258/original/1f1414840e72cea3.png) |
-| Symbols                    | :fuckcopyright:               | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/099/526/original/47155ce035776ea2.png) |
-| Symbols                    | :link:                        | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/100/179/original/732b79e6b8b94528.png) |
-| Symbols                    | :loading:                     | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/022/912/original/5f5a8766e1050953.png) |
-| Symbols                    | :neverEnding:                 | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/102/430/original/ee03e95ce91e89e6.png) |
-| Symbols                    | :promoted:                    | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/052/391/original/1c525a6d939e211c.png) |
-| Symbols                    | :sys_link:                    | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/100/172/original/1579dcf2f649292c.png) |
-| Symbols                    | :tiktok:                      | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/102/856/original/7c32cc6c89b714ad.png) |
-| Symbols                    | :trans_comm:                  | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/022/911/original/aa7da80f47804564.png) |
-| Symbols                    | :womRi:                       | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/110/467/original/c65860c4971cfba0.png) |
-| Tech                       | :battery_empty:               | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/099/536/original/2d37aa2e8c8880b5.png) |
-| Tech                       | :battery_medium:              | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/099/535/original/6ebb91f5b87dc995.png) |
-| Tech                       | :clippy:                      | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/052/381/original/9965034a474b5a8d.png) |
-| Tech                       | :firefox:                     | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/126/641/original/fbb9b5b5a0bd8b8d.png) |
-| Tech                       | :k8s:                         | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/102/415/original/df54cf16ce5a1c13.png) |
-| Tech                       | :pyconil:                     | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/116/736/original/2c851b6874d9a544.png) |
-| Tech                       | :python:                      | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/116/737/original/a341c804b4a039c0.png) |
-| Tech                       | :tux:                         | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/108/270/original/340a32c9be48a556.png) |
-| Tech                       | :ubuntu_logo:                 | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/108/271/original/eb8ee5f8d9da0e4e.png) |
-| Text                       | :oof:                         | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/052/390/original/84a524d2d59497f3.png) |
-| TomerAshur                 | :battery_low:                 | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/120/907/original/b268c89fb70dc130.png) |
-| Tooot.im: Keyboard         | :f_key:                       | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/098/162/original/220345af2c4fce82.png) |
-| Tooot.im: Keyboard         | :ms_keyboard:                 | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/098/153/original/9fc994e7a9485426.png) |
-| Tooot.im: Keyboard         | :touhou_key_c:                | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/098/157/original/074804ecf32666aa.png) |
-| Tooot.im: Keyboard         | :touhou_key_down:             | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/098/159/original/c549dbbd4bd5f80a.png) |
-| Tooot.im: Keyboard         | :touhou_key_left:             | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/098/160/original/7186a027f02ba518.png) |
-| Tooot.im: Keyboard         | :touhou_key_right:            | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/098/161/original/bbc07ebfbe3d4e05.png) |
-| Tooot.im: Keyboard         | :touhou_key_shift:            | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/098/154/original/67f4f61f6beaa02e.png) |
-| Tooot.im: Keyboard         | :touhou_key_up:               | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/098/158/original/630d8f09c533e2b8.png) |
-| Tooot.im: Keyboard         | :touhou_key_x:                | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/098/156/original/47aa57d7c5f03a01.png) |
-| Tooot.im: Keyboard         | :touhou_key_z:                | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/098/155/original/b845dc64b48b962f.png) |
-| Tooot.im: Questions        | :blobmojiquestion:            | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/098/168/original/362381436dbd9254.png) |
-| Tooot.im: Questions        | :ms_exclamation_question:     | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/098/164/original/030b7a4a52e81bbd.png) |
-| Tooot.im: Questions        | :pinkquestion:                | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/098/167/original/bae1a004ce2bb176.png) |
-| Tooot.im: Questions        | :pinkquestions:               | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/098/166/original/b8a7eddba45fd633.png) |
-| Tooot.im: Questions        | :question_block:              | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/098/165/original/a37b6de480c31aae.png) |
-| Twitter                    | :deadbird:                    | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/126/396/original/5d659b85b659a62b.png) |
-| Twitter                    | :twitter:                     | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/102/414/original/15e2a367c1bf375f.png) |
-| Verified                   | :Elsa:                        | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/101/069/original/1edca18b081b6a54.png) |
-| Verified                   | :Lychee_verified:             | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/101/093/original/4ef563cfacbacf06.png) |
-| Verified                   | :Y_Verified:                  | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/112/628/original/1b798e080680fe9d.png) |
-| Verified                   | :bisV:                        | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/101/759/original/0ed1fde5cf738bb2.png) |
-| Verified                   | :black_verified:              | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/102/112/original/70e693f9e5bdcf33.png) |
-| Verified                   | :blue_questionMark:           | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/101/712/original/a92a86f51da336bf.png) |
-| Verified                   | :bnVerified:                  | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/117/689/original/1b22498e3fd56670.png) |
-| Verified                   | :bqv:                         | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/101/737/original/dd598e43a41f19f9.png) |
-| Verified                   | :chCV:                        | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/112/612/original/d9d9c7c495a1607f.gif) |
-| Verified                   | :deepPurple_verified:         | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/101/730/original/407c3bcdc8f25523.png) |
-| Verified                   | :green_verified:              | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/101/537/original/34af57448d018546.png) |
-| Verified                   | :notVerified:                 | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/112/639/original/07e0b12bff741b74.png) |
-| Verified                   | :orange_verified:             | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/100/922/original/155c5a6302036070.png) |
-| Verified                   | :pinkDots_verified:           | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/101/706/original/f5bd202d967464b4.png) |
-| Verified                   | :pink_verified:               | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/100/513/original/984020bac58761bf.png) |
-| Verified                   | :queer_valid:                 | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/022/929/original/0761241ed9162f07.png) |
-| Verified                   | :red_verified:                | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/100/923/original/949275e9e8760229.png) |
-| Verified                   | :rnVerified:                  | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/112/638/original/47f845ed2ffdb9f0.png) |
-| Verified                   | :sea_verified:                | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/100/934/original/c777db5d7444c814.png) |
-| Verified                   | :sticker_coffeevied:          | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/100/207/original/bfe176e1b5a9a40b.png) |
-| Verified                   | :t_ver:                       | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/110/183/original/af0763c6541d52f8.png) |
-| Verified                   | :trans_verified:              | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/101/113/original/7f6cb32980d96bf0.png) |
-| Verified                   | :verified:                    | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/050/504/original/5d640bb4943a41c6.png) |
-| Verified                   | :verified_flashing:           | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/135/113/original/08a779f8a7372d44.png) |
-| Verified                   | :white_verified:              | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/102/114/original/e912cd68760cc9e2.png) |
-| Verified                   | :xbVerified:                  | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/112/640/original/f7f9f6710bb9115c.png) |
-| blobs                      | :ablobcatangel:               | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/097/743/original/57797f665363a97c.png) |
-| blobs                      | :ablobcatbongo:               | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/097/748/original/4266ba0a5f60e292.png) |
-| blobs                      | :ablobcatbongotwitter:        | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/097/725/original/25f0658357efac4d.gif) |
-| blobs                      | :ablobcatwave:                | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/097/747/original/cee8e6e96b3c7994.png) |
-| blobs                      | :blobCatShock:                | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/097/750/original/e6b9dc7328d4c9dd.png) |
-| blobs                      | :blob_cat_ohnoes:             | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/097/737/original/5cb7423b614c5d8e.png) |
-| blobs                      | :blobaviator:                 | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/097/738/original/3704b9f703a9ebdf.png) |
-| blobs                      | :blobaww:                     | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/022/880/original/513a515c842b2444.png) |
-| blobs                      | :blobcat:                     | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/097/736/original/2d78900d217edb49.png) |
-| blobs                      | :blobcatdrool:                | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/097/751/original/7e505cdbc84473e3.png) |
-| blobs                      | :blobcatheart:                | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/097/734/original/6aae0cccdd7be6d6.png) |
-| blobs                      | :blobcathug:                  | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/097/733/original/8ebf16917a0e275e.png) |
-| blobs                      | :blobcathyper2:               | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/097/742/original/8252270f9f817121.png) |
-| blobs                      | :blobcatknife:                | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/097/731/original/b65aff6d03736673.png) |
-| blobs                      | :blobcatpats:                 | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/097/739/original/52e05d2ee063fa50.png) |
-| blobs                      | :blobcatsleep:                | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/097/745/original/f423546e0a9d34d2.png) |
-| blobs                      | :blobcatsleepless:            | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/097/749/original/74c5c4a69ac61ab2.png) |
-| blobs                      | :blobcatspace:                | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/097/746/original/62c877f291374588.png) |
-| blobs                      | :blobcatsweat:                | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/097/752/original/2bf62633f3a1b596.png) |
-| blobs                      | :blobcatthink:                | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/097/753/original/e59b45823ad41cc0.png) |
-| blobs                      | :blobcatwavereverse:          | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/097/741/original/444ff3ab98e3a002.png) |
-| blobs                      | :blobheart:                   | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/033/792/original/965ae4bd5fc5f85b.png) |
-| blobs                      | :blobheartcat:                | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/097/732/original/30143c2950c271a1.png) |
-| blobs                      | :blobheartraccoon:            | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/097/730/original/95ca24c30e9f7285.png) |
-| blobs                      | :blobnomcookie:               | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/097/735/original/f76f45d9beabdce4.png) |
-| blobs                      | :blobpats:                    | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/097/729/original/a3811d4a9a717b8d.png) |
-| blobs                      | :blobsmile:                   | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/097/740/original/b59b6cf0719241ec.png) |
-| blobs                      | :pusheenblob:                 | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/097/727/original/bc85f2dcf73aebce.png) |
-| blobs                      | :rainblob:                    | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/097/728/original/cf4774e191ff282d.png) |
-| flags                      | :BiFl:                        | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/110/452/original/44e273fcd2c0d70e.png) |
-| flags                      | :RaFl:                        | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/110/451/original/e7e89edb04b88e51.png) |
-| flags                      | :bisexual:                    | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/012/684/original/2731e94d3e62b74c.png) |
-| flags                      | :free_Belarus:                | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/101/864/original/5cc68be15853942a.png) |
-| flags                      | :polypan:                     | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/117/933/original/776fcc1f0bf7b6a8.png) |
-| flags                      | :pride:                       | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/012/686/original/a0062464b5ffd7f4.png) |
-| flags                      | :trans:                       | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/022/886/original/4f847ff1e730bc46.png) |
-| hearts                     | :BlobhajPrideHeart:           | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/137/832/original/ace5da19fcfc9a0c.png) |
-| hearts                     | :BlobhajTinyHeart:            | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/137/833/original/c60a4908833c034d.png) |
-| hearts                     | :BlobhajTransPrideHeart:      | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/137/806/original/8ab4f2a12c8d3960.png) |
-| hearts                     | :QueerCatHeart_Agender:       | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/137/810/original/f0d2365d5e29b04c.png) |
-| hearts                     | :QueerCatHeart_Trans:         | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/137/811/original/5abb20ab45a7df8b.png) |
-| hearts                     | :ablobcatheart:               | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/137/826/original/5f2809f309876cb4.png) |
-| hearts                     | :ablobcatheartbroken:         | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/137/844/original/5e7b582a63dcf1c3.png) |
-| hearts                     | :agooglehearts:               | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/137/834/original/51b241dd92565390.png) |
-| hearts                     | :anarchoheart2:               | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/137/819/original/e7ac6249f7f34c02.png) |
-| hearts                     | :blobcatheartbroken:          | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/137/851/original/8d4144a546c4783d.png) |
-| hearts                     | :blobcathearthug:             | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/137/805/original/0436d97609691bb7.png) |
-| hearts                     | :blobcatkissheart:            | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/137/842/original/eac2f8ba12639e91.png) |
-| hearts                     | :blobfoxheart:                | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/137/821/original/3ce2e03fcaa70e9a.png) |
-| hearts                     | :blobhearteyes:               | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/137/840/original/d5309aaae981fce1.png) |
-| hearts                     | :blobhearteyesa:              | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/137/804/original/dde3577e38d8712f.png) |
-| hearts                     | :celtransheart:               | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/137/812/original/d26cb0cdeef8927f.gif) |
-| hearts                     | :cybre_heart_pink:            | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/137/847/original/2b64694e076fde3f.png) |
-| hearts                     | :disqheart:                   | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/137/846/original/0151287a161d295b.png) |
-| hearts                     | :flan_hearts:                 | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/137/820/original/8d4fe2d5611fa7be.png) |
-| hearts                     | :heart_ace:                   | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/137/807/original/9f403431ace872bf.png) |
-| hearts                     | :heart_agender:               | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/137/835/original/87f518f998830c22.png) |
-| hearts                     | :heart_aro:                   | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/137/808/original/5644c3adcd6d23d3.png) |
-| hearts                     | :heart_as:                    | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/137/813/original/e48428c0f06bf47e.png) |
-| hearts                     | :heart_asexual:               | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/137/817/original/648fb5deecd3f165.png) |
-| hearts                     | :heart_bigender:              | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/137/836/original/fcae8e1f6548f7ba.png) |
-| hearts                     | :heart_cybre_a11ce1:          | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/137/848/original/4bbe4dbd6c326499.png) |
-| hearts                     | :heart_demiboy:               | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/137/838/original/c3037b5ba85cb6d9.png) |
-| hearts                     | :heart_demigirl:              | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/137/837/original/f3b86e1060330dbc.png) |
-| hearts                     | :heart_eyes_cat_bi:           | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/137/799/original/1fc3e1e411e792c0.png) |
-| hearts                     | :heart_eyes_cat_lesb:         | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/137/800/original/77803dd86cc179f0.png) |
-| hearts                     | :heart_eyes_cat_trans:        | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/137/801/original/03d402c1663a47ad.png) |
-| hearts                     | :heart_genderfluid:           | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/137/802/original/029465cc9706a063.png) |
-| hearts                     | :heart_is:                    | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/137/839/original/6537debc82d5d72b.png) |
-| hearts                     | :heart_lesb:                  | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/137/809/original/4e508d005ae315cc.png) |
-| hearts                     | :heart_lesbian:               | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/137/803/original/2fc70bb24fd44da9.png) |
-| hearts                     | :heart_rainbow:               | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/137/816/original/93a37b5af5610ff1.png) |
-| hearts                     | :heartcyber:                  | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/137/815/original/6d6e16c3856fb21e.png) |
-| hearts                     | :heartlightgreen:             | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/137/824/original/7daaa0b39a3bdb7a.png) |
-| hearts                     | :heartnb:                     | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/137/828/original/fa50e55b35b16a7e.png) |
-| hearts                     | :heartorange:                 | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/137/830/original/b62212fafa245b9b.png) |
-| hearts                     | :heartpink:                   | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/137/829/original/bc634ae7ba87788e.png) |
-| hearts                     | :heartpostleft:               | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/137/822/original/a80221e6d5fd7052.png) |
-| hearts                     | :heartpride:                  | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/137/831/original/3504d4ca4825734e.png) |
-| hearts                     | :heartpurple:                 | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/137/823/original/2a7225cf57a051b7.png) |
-| hearts                     | :heartred:                    | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/137/825/original/15eadcaed71d9ca7.png) |
-| hearts                     | :hearts_swirl_lesbian:        | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/137/814/original/3f4c7a6a7d094b4c.png) |
-| hearts                     | :hearttrans:                  | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/137/827/original/d5ce481162c5318f.png) |
-| hearts                     | :meowheart:                   | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/137/841/original/bbc028cb3b7f7136.png) |
-| hearts                     | :miku_heart:                  | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/137/850/original/1dfe19b064aa480a.png) |
-| hearts                     | :nobeko_heart:                | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/137/845/original/30df492b0cbd87ca.png) |
-| hearts                     | :pixelheart:                  | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/137/818/original/b63e4a38ba744eb2.png) |
-| hearts                     | :plural_heart:                | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/137/843/original/60b6123a67ee8414.png) |
-| hearts                     | :rainbow_heart:               | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/137/849/original/01a94f322d0868e0.png) |
-| tooot.im                   | :Hugging_2:                   | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/097/924/original/cf9f3a54f682bc05.png) |
-| tooot.im                   | :Mstrawberry:                 | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/095/134/original/68ee9435c6bf6112.png) |
-| tooot.im                   | :Strawberry:                  | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/095/135/original/71a2f720c456968c.png) |
-| tooot.im                   | :Strawberry_Jump:             | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/099/520/original/c47b7a000c4eaabd.gif) |
-| tooot.im                   | :Toootim_Love:                | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/100/582/original/73ff256f1de45d15.png) |
-| tooot.im                   | :Toootim_Mascot:              | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/095/099/original/ae7aa353ad2100ca.png) |
-| tooot.im                   | :blobcatnomstrawberry:        | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/095/136/original/edf0dd286a8b4313.png) |
-| tooot.im                   | :boker:                       | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/099/744/original/856cc1d29c34549b.gif) |
-| tooot.im                   | :chocolate_strawberry:        | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/095/132/original/1855508eabf95d38.png) |
-| tooot.im                   | :fuckThePolice:               | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/099/543/original/e326fb62bf42b8bd.png) |
-| tooot.im                   | :krem:                        | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/130/061/original/32137268a77a5175.png) |
-| tooot.im                   | :mastoot:                     | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/095/097/original/072fe453a1fb20cc.png) |
-| tooot.im                   | :strawberry1:                 | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/095/133/original/9e466f4e890b01dd.png) |
-| tooot.im                   | :strawberry_Reno_A:           | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/097/691/original/aaa3f9582b683cdb.png) |
-| tooot.im                   | :strawberry_TSFruits:         | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/097/690/original/c0534cf8596d018e.png) |
-| tooot.im                   | :strawberry_Vincent_Le_Moign: | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/097/696/original/f0e77a3135f2eda5.png) |
-| tooot.im                   | :strawberry_box_Lima_Studio:  | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/097/697/original/cb5de18c0d3482ca.png) |
-| tooot.im: Gaming           | :RainbowLink:                 | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/100/173/original/105769b63f38edd8.png) |
-| tooot.im: Gaming           | :amariokartbowser:            | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/100/187/original/a1ed04da53e975ec.png) |
-| tooot.im: Gaming           | :amariokartdk:                | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/100/191/original/3c6a35384590f883.png) |
-| tooot.im: Gaming           | :amariokartluigi:             | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/100/192/original/f429716336b23d68.png) |
-| tooot.im: Gaming           | :amariokartprincess:          | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/100/193/original/925f833fc170fd41.png) |
-| tooot.im: Gaming           | :amariokartyoshi:             | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/100/194/original/1b58aa9c09f14fd7.png) |
-| tooot.im: Gaming           | :blobcatgamer:                | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/100/200/original/f603dabcf71b4283.png) |
-| tooot.im: Gaming           | :blobcatgamer2:               | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/100/201/original/13255745409c6c0a.png) |
-| tooot.im: Gaming           | :blobgamer:                   | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/100/202/original/f547bb49065d3e8a.png) |
-| tooot.im: Gaming           | :flan_gamer:                  | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/100/199/original/3d580697f8f6847e.png) |
-| tooot.im: Gaming           | :gamecontroller:              | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/100/168/original/645c1153614c5bb5.png) |
-| tooot.im: Gaming           | :gamepad:                     | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/100/166/original/bc28a90b2c77a214.png) |
-| tooot.im: Gaming           | :legendarylink:               | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/100/180/original/e9ed5752a14b9a7a.png) |
-| tooot.im: Gaming           | :mario:                       | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/100/184/original/f14e3b59471cf74a.png) |
-| tooot.im: Gaming           | :mario_flower:                | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/100/196/original/b0decb9d2b132736.png) |
-| tooot.im: Gaming           | :mario_jump:                  | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/100/189/original/38b278a3f34d4073.png) |
-| tooot.im: Gaming           | :mario_kart_blue_shell:       | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/100/190/original/4d39c671161efb31.png) |
-| tooot.im: Gaming           | :mario_mushroom:              | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/100/186/original/2c1a96f7c11633fa.png) |
-| tooot.im: Gaming           | :mario_star:                  | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/100/195/original/c439815a064dc326.png) |
-| tooot.im: Gaming           | :mk_mario:                    | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/100/185/original/072b5eab5f1c51dd.png) |
-| tooot.im: Gaming           | :nes_link:                    | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/100/175/original/3542571968ec9b2a.png) |
-| tooot.im: Gaming           | :nes_link_l:                  | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/100/177/original/5df80a9f1f0c9c09.png) |
-| tooot.im: Gaming           | :nes_link_r:                  | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/100/176/original/22e7991419fc53e8.png) |
-| tooot.im: Gaming           | :nes_link_u:                  | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/100/178/original/adcb1803db27f913.png) |
-| tooot.im: Gaming           | :pacmanblinky:                | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/100/171/original/02e61711ce8acaac.png) |
-| tooot.im: Gaming           | :triforce:                    | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/100/183/original/9608a216503678be.png) |
-| tooot.im: Gaming           | :zelda:                       | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/100/169/original/15205fe5f3328c9c.png) |
-| tooot.im: Gaming           | :zlink:                       | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/100/170/original/047eaed51213a418.png) |
-| tooot.im: Party            | :Balloons:                    | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/110/480/original/67b954605d649bdf.gif) |
-| tooot.im: Party            | :DuckDance_32:                | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/100/213/original/1465aaa1a462672b.png) |
-| tooot.im: Party            | :aCoronaDance:                | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/100/225/original/a7ac949273b39944.gif) |
-| tooot.im: Party            | :amarioluigidance:            | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/100/188/original/d6e2e1fda5ea2e6d.png) |
-| tooot.im: Party            | :amongUsDance:                | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/100/227/original/aff9dc2f13acc795.gif) |
-| tooot.im: Party            | :bunnydance:                  | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/100/222/original/32b382bcadffeb25.gif) |
-| tooot.im: Party            | :dance:                       | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/100/216/original/e677b16012c09813.png) |
-| tooot.im: Party            | :ferrisdance:                 | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/100/214/original/9f6f8601d5830cd4.png) |
-| tooot.im: Party            | :hamster_dance:               | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/100/218/original/8e5ed0c3f30fd11c.gif) |
-| tooot.im: Party            | :hk_dance:                    | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/100/219/original/d35361fcf02a0a39.gif) |
-| tooot.im: Party            | :megadance:                   | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/100/224/original/9879ebf4b6f4ecdc.png) |
-| tooot.im: Party            | :pikachuDance:                | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/100/217/original/77a0a9499719abe6.png) |
-| tooot.im: Party            | :pusheen_dancing:             | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/100/221/original/1e1587d14ecab064.gif) |
-| tooot.im: Party            | :rainbowdance:                | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/100/211/original/fe9bf996a13910de.png) |
-| tooot.im: Party            | :ratdance:                    | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/100/212/original/2c1ab833cf4cda71.gif) |
-| tooot.im: Party            | :rickdance:                   | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/100/223/original/a8b52154a6deb7fe.gif) |
-| tooot.im: Party            | :spongebob_staydance:         | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/100/220/original/8b109bfb841402a6.gif) |
-| tooot.im: Party            | :sticker_dancingelephant:     | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/100/205/original/947420dfbe93812a.png) |
-| tooot.im: Party            | :tapdance:                    | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/100/226/original/e1a17cb420477fc2.png) |
-| tooot.im: Soni Sokell Pack | :str:                         | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/097/707/original/ac39bfaa8a63d333.png) |
-| tooot.im: Soni Sokell Pack | :strawberry_astonished:       | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/097/699/original/d2bb6799be70ec46.png) |
-| tooot.im: Soni Sokell Pack | :strawberry_cold:             | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/097/700/original/5da70a2a3db16833.png) |
-| tooot.im: Soni Sokell Pack | :strawberry_crying:           | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/097/702/original/04a2aa5f7c166ee6.png) |
-| tooot.im: Soni Sokell Pack | :strawberry_dizzy:            | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/097/701/original/310cde3c267eec66.png) |
-| tooot.im: Soni Sokell Pack | :strawberry_nauseated:        | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/097/703/original/1157bfe247b542ab.png) |
-| tooot.im: Soni Sokell Pack | :strawberry_pleading:         | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/097/704/original/94018db1477d6e68.png) |
-| tooot.im: Soni Sokell Pack | :strawberry_pouting:          | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/097/705/original/22a3677692034f2a.png) |
-| tooot.im: Soni Sokell Pack | :strawberry_sick:             | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/097/706/original/171689b3484f29fc.png) |
-| tooot.im: Soni Sokell Pack | :strawberry_smiling:          | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/097/708/original/a2f59d09fa425b3f.png) |
-| אנרכיה                     | :acab:                        | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/022/887/original/fb996f59bc025108.png) |
-| אנרכיה                     | :anarchismhebrew:             | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/098/607/original/95e6c073566a0a03.png) |
-| אנרכיה                     | :anarchismred:                | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/022/889/original/e1c9cfcc75a66b5c.png) |
-| אנרכיה                     | :anarchy:                     | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/012/683/original/4c3d89bcea48b778.png) |
-| אנרכיה                     | :anartrans_symbol_black:      | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/022/890/original/553e01d87a225c0e.png) |
-| אנרכיה                     | :ancom:                       | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/022/888/original/d6590a2915ae8eb6.png) |
-| אנרכיה                     | :ancomheart:                  | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/126/389/original/03ef48bdec4dd6cb.png) |
-| אנרכיה                     | :antifa:                      | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/022/879/original/d16781242be5c141.png) |
-| אנרכיה                     | :blocblob:                    | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/022/935/original/0688367bb0dabab3.png) |
-| אנרכיה                     | :ecoanarchism:                | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/098/604/original/f5b61db04eb5bf9d.png) |
-| אנרכיה                     | :ecoanarchism_heart:          | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/098/605/original/26225895b4d56f27.png) |
-| אנרכיה                     | :jewish_anarchism:            | ![](https://cdn.masto.host/tooot/custom_emojis/images/000/033/793/original/8bb390a7d51740e1.png) |
+| category                   | shortcode                     | Output                                                |
+|:---------------------------|:------------------------------|:------------------------------------------------------|
+| 420                        | :420:                         | ![](DIR/d15bba387a33563c42ef2e0ccf68fbef5b8dbe2b.png) |
+| 420                        | :spliff:                      | ![](DIR/cfdd8b62f5c2624556d8c52e06632e67b61387ed.png) |
+| Anger                      | :bund:                        | ![](DIR/fb80b00fa31d93a4fde241273a6edfc68d0dd842.gif) |
+| Anger                      | :fuck_off:                    | ![](DIR/fd07b9e6c500bd27b2bb7c7c847aa0c9226c5a36.png) |
+| Anger                      | :fuckyeah:                    | ![](DIR/dfb0fc1bd3937c85ec9ab6c6cd46c034e65aa3d4.png) |
+| Anger                      | :punchnazis:                  | ![](DIR/73d533dc36c501fb6075bd9e7ce78c07a16fca12.png) |
+| Animals                    | :Birdy:                       | ![](DIR/97ddb1532209945a7db16fbea7e98be8d477ac8a.png) |
+| Animals                    | :Dambo8:                      | ![](DIR/5d67d92dbc528f8c624fd5bace63306eb91908f7.png) |
+| Animals                    | :Srauka:                      | ![](DIR/9244e7feb441428214bb062f26f4fc07d18b494d.png) |
+| Animals                    | :fox_face:                    | ![](DIR/9c4ed9d57c2b505d21cfb3190f690b6718607a8a.png) |
+| Animals                    | :gnu:                         | ![](DIR/57227fce2dfc8bfd250ad0cb772ebd34b2d34572.png) |
+| Animals                    | :kfisher:                     | ![](DIR/7761078539c78d90c5eb529121c5680e09fd3721.png) |
+| Animals                    | :ohgod_ohfuck:                | ![](DIR/19a4973593feff0a3c96dc5f9afcf93d4e3b7e19.png) |
+| Animals                    | :red_panda:                   | ![](DIR/70333b2cf8c65bef7944d268fc086599e2ed7e05.png) |
+| Blue                       | :blob_raccoon_blueheart:      | ![](DIR/5665a8ed38a1dea87fed92c8f43af8146ef85f06.png) |
+| Blue                       | :blobcatblue:                 | ![](DIR/c9fd3397f480d75de9c08342c441afadbcac9220.png) |
+| Blue                       | :blobcatbluecoffee:           | ![](DIR/1be7f8b51bde1a178cc010cb8588cbc818aff2d7.png) |
+| Blue                       | :blobcatblueegg:              | ![](DIR/ea0171be8dd79a561c65b0f73c005bd7e5f8bdc5.png) |
+| Blue                       | :blue:                        | ![](DIR/da186544ef5a723122f9f9aaf663c3d534040a9e.png) |
+| Blue                       | :blue_fishthink:              | ![](DIR/bbfaaa8335641fbde89ddce969682034fa9576d7.png) |
+| Blue                       | :blue_heart_broken:           | ![](DIR/7734b9c78b683c5f8994641959ae591089ea7927.png) |
+| Blue                       | :blue_jay:                    | ![](DIR/4418ecfc17e08d10667f0e5fb0975dd9c6f26085.png) |
+| Blue                       | :bluejay:                     | ![](DIR/c3b1c94366b2f845b22775acef48ac7acb74270e.png) |
+| Blue                       | :bluetooth:                   | ![](DIR/ffaae9b2809c06f27d3e75de13f7495f9df03683.png) |
+| Blue                       | :fire_blue:                   | ![](DIR/b1e1c165fbfa56aa990c5e898893635b20ce1428.png) |
+| Blue                       | :ms_crt_blue_screen:          | ![](DIR/e36c133a335cbd7e0fc4397cd127d4c9a80e0bee.png) |
+| Blue                       | :pixel_heart_blue:            | ![](DIR/4a902305b05e7bccc3eac98be4c8e8a5d014351b.png) |
+| Blue                       | :tttr_blue:                   | ![](DIR/d77c13023b0009fdef9898f8c3fcbe5ed5ee0be6.png) |
+| Blue                       | :verified_blue:               | ![](DIR/11a38b62c7be12d7673e77c9fc571cb8a86f9358.png) |
+| Bunnies                    | :sticker_abunhdhop:           | ![](DIR/a0871d9e0eb987ea3fca967f6e2aa1bc22daa437.png) |
+| Bunnies                    | :sticker_bun:                 | ![](DIR/6f740302de474291caf35c677ad78c1f6663801a.png) |
+| Bunnies                    | :sticker_bunhd:               | ![](DIR/890413031ff803ce1c45a32a9c9e15b914112c78.png) |
+| Cartoons                   | :MarvinPA:                    | ![](DIR/e0defc3150fcad6d5e6ed68a2f1bfe7e95931b78.png) |
+| Cartoons                   | :SBdotMatrix:                 | ![](DIR/d0c81258b9732a82212cfb39a5369641f2a8a415.gif) |
+| Cartoons                   | :Taz:                         | ![](DIR/4461051452b6434b49e4329308b88acab7a49e92.png) |
+| Cartoons                   | :heartGrogu:                  | ![](DIR/a27edfe8479908db1354d69e9f185c49e2212a51.gif) |
+| Cartoons                   | :morty:                       | ![](DIR/ec5821a7f4cc5d483d298e9990bc096ec8a275bb.png) |
+| Cartoons                   | :oh_no:                       | ![](DIR/d67c7ae8229814e2bbbd1cd3eaaf48d0b76aedfc.png) |
+| Cartoons                   | :shay:                        | ![](DIR/6d8068845a30d79a15a525d78f9d61caac59b5fc.png) |
+| Cartoons                   | :slime:                       | ![](DIR/6cf125d90b5d0af3a87e02193747ce2ff29d709f.png) |
+| Cartoons                   | :starsGrogu:                  | ![](DIR/2c333c97fd66765ae1429a5baf7f5da75a26c1e0.gif) |
+| Cartoons                   | :stepR2D2:                    | ![](DIR/79e7b5b655acfa2438c01d8296746a7d1d14b29a.gif) |
+| Cartoons                   | :unsure_fry:                  | ![](DIR/73ead7d4bb0d4efad7c2bffbc33283486c88659f.png) |
+| Cats                       | :Buki:                        | ![](DIR/81117e6ad322daa2d333a84d0f1f3b9cf13dbd97.png) |
+| Cats                       | :Buki2:                       | ![](DIR/501e6d53eee8878b5f76226ae144258424fcfb21.png) |
+| Cats                       | :Lychee:                      | ![](DIR/971d68b9f9d75568db19d1d81935ecc1bb56eae8.png) |
+| Cats                       | :LycheeSleeps:                | ![](DIR/0334b75cae21cfd602f3e5cfc33e1aa3b24c19be.png) |
+| Cats                       | :PussInBoots:                 | ![](DIR/9e4b1897db440edf7931ea8fc72c588f201433c0.png) |
+| Cats                       | :QueerCat_Trans:              | ![](DIR/bc101701e70772d5231c3c7354881b7b79359c3a.png) |
+| Cats                       | :Timmy:                       | ![](DIR/8fe1c6ac3d6699b042824f198234eec21aa99b72.png) |
+| Cats                       | :Timmy2:                      | ![](DIR/732411f391f3563ca2ecafa0378de9cca95ccb67.png) |
+| Cats                       | :ablobcatattention:           | ![](DIR/7bcd8765569bae1ecbe4ca460d5809a205dc99dc.png) |
+| Cats                       | :blackcat:                    | ![](DIR/ecb333a2a6ea10c9260e486182072e539deb541d.png) |
+| Cats                       | :catHat:                      | ![](DIR/1bf7afddaad36e09355154daceaebd635d391315.gif) |
+| Cats                       | :catW:                        | ![](DIR/e0473a6841cf567a00f835ca0a338249e06f1ffe.png) |
+| Cats                       | :shlomz:                      | ![](DIR/9ef4fb1502872541143368d4706be193fa1e93a7.png) |
+| Cats                       | :sticker_catroll:             | ![](DIR/b03923b05b6c4f999b6736a2614fd4ac08980314.gif) |
+| Cats                       | :zC:                          | ![](DIR/971d68b9f9d75568db19d1d81935ecc1bb56eae8.png) |
+| Diamonds                   | :diamond_bl:                  | ![](DIR/8ad2003dcd52c851d417a598f8a3168b20961256.png) |
+| Diamonds                   | :minecraft_diamond:           | ![](DIR/7874dae2d295f52b8788ad846bba81e8a1a234ef.png) |
+| Diamonds                   | :rainbow_diamond:             | ![](DIR/2a01463edfb473f0f2fe6be7fc149fbd5f02349d.png) |
+| Diamonds                   | :stardew_diamond:             | ![](DIR/9b57b353d50a7d52f185ef7391bbb1368fa4d5f1.png) |
+| Dogs                       | :Dylan:                       | ![](DIR/d3fedc9206c3958fe31b9bd091e96b3e81c45c59.png) |
+| Dogs                       | :HeDog:                       | ![](DIR/c8b34380a58ddb2aea77184a521f148b46501837.png) |
+| Dogs                       | :PurpleDog:                   | ![](DIR/8226db750bed4ee9c35f064b1b67081eef52b644.png) |
+| Dogs                       | :RoniMorDog1:                 | ![](DIR/46881e7704501044f068649f182fbab0ccfe7f90.png) |
+| Dogs                       | :RoniMorDog2:                 | ![](DIR/9e0faccb6b0c548668a097b2bc4cc4b82e09cc75.png) |
+| Dogs                       | :Tolaat:                      | ![](DIR/117bcb0b77f14532595003ef366d60248c948e23.png) |
+| Dogs                       | :only_throw:                  | ![](DIR/bd3317c6ced21e13e69ad53abc605d1b00c1a941.png) |
+| Dogs                       | :pDog:                        | ![](DIR/17dcfcf9de9942434db837094452dcb48c8e36a0.png) |
+| Dogs                       | :rDylan:                      | ![](DIR/800ec3a8860b3417ff5cac3acb04708405104ec3.png) |
+| Faces & Emotions           | :happyBlueFreezing:           | ![](DIR/36a307bc70f1aa8edb139ffc623e7ea55406aa30.png) |
+| Flatart: Valentine’s Day   | :Bulb_Heart:                  | ![](DIR/e3d562eb565f9b8f53406cc902e349fcf24bd3a9.png) |
+| Flatart: Valentine’s Day   | :heart_baloon:                | ![](DIR/65a2ad4c66d7e681e9afc89c9f1a7f7a4f8da66d.png) |
+| Flatart: Valentine’s Day   | :heart_broken:                | ![](DIR/6807483b483c60b0e821e39ee5a26db8f02f0ffd.png) |
+| Flatart: Valentine’s Day   | :heart_face_smile:            | ![](DIR/1f717ab6d1d9d4f4e704446478f7f493a1d4858f.png) |
+| Flatart: Valentine’s Day   | :heart_glasses:               | ![](DIR/f9b29cd350790b5395a30b319a4d7512e4c70772.png) |
+| Flatart: Valentine’s Day   | :heart_hand:                  | ![](DIR/06e8f52b8ea57031f147b8eb271d069efd2dd461.png) |
+| Flatart: Valentine’s Day   | :love_chat:                   | ![](DIR/1d85c720c95ff00f675595e845838a2ec69551c9.png) |
+| Flatart: Valentine’s Day   | :love_flower:                 | ![](DIR/d6c4cb2bc56e3f4bf2fcfef217dd264e7fd02d17.png) |
+| Food                       | :coffee_clink:                | ![](DIR/db2a47cc5da4b52bc6f5b90565907d3d8e800e99.png) |
+| General: Fediverse         | :Fedi_Green:                  | ![](DIR/b6b908d1e3db6f0c8bd50e5c5e4e367a821fe263.png) |
+| General: Fediverse         | :activityPub:                 | ![](DIR/3ca653d8adb39183da4c2f4e49178fc5a155edd0.png) |
+| General: Fediverse         | :bookwyrm:                    | ![](DIR/e9f6bc1ea3d1878a5d3124637ccd8a87505700d5.png) |
+| General: Fediverse         | :boostRequest:                | ![](DIR/7862af62037d648c9bb4531a0d9be3bcf80c994d.png) |
+| General: Fediverse         | :boost_no:                    | ![](DIR/4abfeab47a34afeb1229740da16d9b334739961a.png) |
+| General: Fediverse         | :boost_ok:                    | ![](DIR/ec677b4cb15aa49f87dcfac14aa0390a493b2fca.png) |
+| General: Fediverse         | :calckey:                     | ![](DIR/c4b183b922a94fe826cfd10d8185ed11c0cdc2c5.png) |
+| General: Fediverse         | :diaspora:                    | ![](DIR/fd48717cd80fa53cc230bec0fa985ed2ec754efe.png) |
+| General: Fediverse         | :dont_at_me:                  | ![](DIR/5a6fff83019d68389ad889409ebceb011205cadb.png) |
+| General: Fediverse         | :fedi:                        | ![](DIR/ef2e0207b3030af6d355db75f07d8cea15d327ee.png) |
+| General: Fediverse         | :fedisearch:                  | ![](DIR/e327489c5f7b58b3689861ccd1e98db508ca1824.png) |
+| General: Fediverse         | :fediverse:                   | ![](DIR/c72edbb7a16185e97e1ca77b27d8508b20a4a2df.png) |
+| General: Fediverse         | :fediverseShiny:              | ![](DIR/2411cb8821b4fd499204d48ef2ca348fe3852922.png) |
+| General: Fediverse         | :friendica:                   | ![](DIR/22dcb939832b197ede1d3f9e9a1366035e72430a.png) |
+| General: Fediverse         | :funkwhale:                   | ![](DIR/3314a746ea702a1b8686d9e164dd19d2f915c415.png) |
+| General: Fediverse         | :gnusocial:                   | ![](DIR/28566c5219d22a15227e2941aa4b1e1577fa94a4.png) |
+| General: Fediverse         | :gotosocial:                  | ![](DIR/c07240fed905d7d57eeaf9d84e3d5754319eaaa9.png) |
+| General: Fediverse         | :keyoxide:                    | ![](DIR/471676d19f2986a80bc0b01e102dd8f65066b81c.png) |
+| General: Fediverse         | :lemmy:                       | ![](DIR/b6a061f8b8664e4d7c88516aa3eeeead82be3a1e.png) |
+| General: Fediverse         | :misskey:                     | ![](DIR/52c4a7080eb44fbc641fa276e9198d44e6f0e536.png) |
+| General: Fediverse         | :mobilizon:                   | ![](DIR/523773cf16f8e3c12a2e20c324b9f0b70d79822a.png) |
+| General: Fediverse         | :ms_hash:                     | ![](DIR/f44879d98274c7f466148f3800cd7e15ae7550cf.png) |
+| General: Fediverse         | :peertube:                    | ![](DIR/6d94906e1d230ced90a5b78284cc7205b73613e7.png) |
+| General: Fediverse         | :pixelfed:                    | ![](DIR/ef2583679c6499d67138fb7437e74f005fb0658f.png) |
+| General: Fediverse         | :pleroma:                     | ![](DIR/f42cd77538d3d539caa3969c5384eeb9bb9cade1.png) |
+| General: Fediverse         | :writefreely:                 | ![](DIR/eebf62271030042dfbef3a58d32fb4d6a2457392.png) |
+| General: Mastodon          | :Logo_New:                    | ![](DIR/815ba892564e85de60e16b6c9bddd63b9d5cea10.png) |
+| General: Mastodon          | :elephant_Sumatra:            | ![](DIR/2f64ba56b71538b4b0c9053c3acd00f1c659ae29.png) |
+| General: Mastodon          | :elephant_Thiago_Silva:       | ![](DIR/71cac18e4e395550e38ea094d1a14bccc4d5fc9a.png) |
+| General: Mastodon          | :elephant_Vector_Place:       | ![](DIR/17b2d9fb367a60cfbc856b3ef6c6033f2da1e0df.png) |
+| General: Mastodon          | :genericmascot:               | ![](DIR/47e41c9506e769d353e9bb2974c3e3e3752fde99.png) |
+| General: Mastodon          | :hometown:                    | ![](DIR/ae15d00e346ec861c56004bcf3eb96b452b7ec0a.png) |
+| General: Mastodon          | :lgbt_mastodon:               | ![](DIR/de2625e6519fca4c20390ea9a6c385268962556c.png) |
+| General: Mastodon          | :mammoth:                     | ![](DIR/4e01b2750ae807a91971336a27f2d4544f88d91b.png) |
+| General: Mastodon          | :mastodon:                    | ![](DIR/de587ac54ed64b9792dea6ee73feb88bb56581b5.png) |
+| General: Mastodon          | :toot:                        | ![](DIR/d73b165058ad492b3798260d767fc9a431cf4178.png) |
+| Hearts                     | :AnHeart:                     | ![](DIR/9e6b486a0dd22e32fe83312a913a9d0709bf91e7.png) |
+| Hearts                     | :RaHeart:                     | ![](DIR/b43aeae02cdbe057b070b955b139db87eac95778.png) |
+| Hearts                     | :heart_bi:                    | ![](DIR/52ae8c7c17148215ea504ab3b79626ccd190e746.png) |
+| Hearts                     | :heart_gq:                    | ![](DIR/389eae2df32c8a92c96eab8d79fdd6c7fe93f9d2.png) |
+| Hearts                     | :heart_nb:                    | ![](DIR/bac7477db84645748fe0643140b7cdf889ad21dc.png) |
+| Hearts                     | :heart_pan:                   | ![](DIR/d15b34cd23d95b7d87dc95334d69abbd5eba7020.png) |
+| Hearts                     | :heart_pride:                 | ![](DIR/f491871ba9fb63137014d2b48da7cabeda849425.png) |
+| Hearts                     | :heart_trans:                 | ![](DIR/5f13ffa0394b20a52eec78bcd5a980de54535c7b.png) |
+| Holidays                   | :SantaHat:                    | ![](DIR/ad9946fdd16160893a1770a8c39694a0dbdca991.png) |
+| Holidays                   | :Yolka:                       | ![](DIR/0d0c2cd560a8aeeb005f50c96e6540e80b0e70dc.gif) |
+| Mastodon Apps              | :halcyon:                     | ![](DIR/835258cf1462df9bae3acdeb41edb91f1bb35f48.png) |
+| Mastodon Apps              | :imast_ios:                   | ![](DIR/64e1fbf5990f6d5d780c28c702fda12a7ebe517b.png) |
+| Mastodon Apps              | :subwaytooter:                | ![](DIR/fbbcbe986c29bd59e940c1d0a2da7f673aafde36.png) |
+| Mastodon Apps              | :thedesk:                     | ![](DIR/e1292b3f42714b1921cff0a59a1a1cef054a6b96.png) |
+| Mastodon Apps              | :tootle:                      | ![](DIR/e10368231cf4fece0182a34638f283ebbcb74d7b.png) |
+| Mastodon Apps              | :tusky:                       | ![](DIR/950a319037cd0f8e8d68f20901655ee832cb2656.png) |
+| Memes                      | :Avia:                        | ![](DIR/643e468a4d512f7b3575b75dbbec23b3fd0858e8.png) |
+| Nature                     | :pRain:                       | ![](DIR/82f6ca9d281ef4d86a1985b41c243509208fcfac.png) |
+| Nature                     | :purpleRain:                  | ![](DIR/82f6ca9d281ef4d86a1985b41c243509208fcfac.png) |
+| Nature                     | :vegan:                       | ![](DIR/ff667e00733d140b550e3725542c7155b6072e9f.png) |
+| Oranges                    | :OrangeTea:                   | ![](DIR/8feec5e06e8e63d8289ddec0d4b763983942d28b.gif) |
+| Oranges                    | :among_us_orange_dance:       | ![](DIR/4407c9e83720ba17a293084a2327351bdb3aedbd.gif) |
+| Oranges                    | :gw2_catmander_orange:        | ![](DIR/0307d3876b7ab8fa438bffa186b89b64d2f6cae0.png) |
+| Oranges                    | :kurage_orange:               | ![](DIR/7be265c054bf4b7311d653645f66e7326dee47f8.png) |
+| Oranges                    | :ms_orange_heart:             | ![](DIR/4cfc5343e5ea8e6040612436066239519947b237.png) |
+| Oranges                    | :orangeverification:          | ![](DIR/b47b0ff54b10e90b9ed5fd4d0cca58fc69f7a381.gif) |
+| Oranges                    | :portalorange:                | ![](DIR/9174baec9be2bb2d50bc7bb774a643f818a277d3.png) |
+| Oranges                    | :portalorangeparrot:          | ![](DIR/3829e7c39023f4dee09d6a243dcc58b7a582bc13.gif) |
+| People                     | :Leibo:                       | ![](DIR/23305b994d1e8f21499c5fbe642921ff1ad8e597.gif) |
+| People                     | :Me:                          | ![](DIR/06876774235c21b3153e568f656668c766127e01.png) |
+| People                     | :Ziv:                         | ![](DIR/432519b6a114237d6848a204a58f7c87ecaa695e.png) |
+| People                     | :bfy:                         | ![](DIR/4d6f1a2960417b1214c13f5eadfeda78f7d99dfb.png) |
+| People                     | :birdKiller:                  | ![](DIR/3c0e92c531afca1aa0324caaabcaff9c585967c5.png) |
+| People                     | :donMac:                      | ![](DIR/a5091d9d2be08503577c9449540812a653aa8096.png) |
+| People                     | :gM:                          | ![](DIR/349ef918edee179a0aa57ea5dc515e8c039cf7b3.png) |
+| People                     | :marx:                        | ![](DIR/48c75e9783e9aaf2a986ca1991c5fb4aa90d1803.png) |
+| People                     | :marx_thinking:               | ![](DIR/869d1583338e09dfe81fe8381b5e2fed4681ab1b.png) |
+| People                     | :rosa:                        | ![](DIR/7abf65d49212b42a6beeae73178db0f7c06e5689.png) |
+| Purples                    | :2362_Flying_Hearts_Purple:   | ![](DIR/52f4afd8fbbae21ba63fc97aeac0580d1966e4df.gif) |
+| Purples                    | :PurpleTea:                   | ![](DIR/08dde2f4a0b96f624a4839697415401eae7eeb2f.gif) |
+| Purples                    | :amongPurple:                 | ![](DIR/f0689c4f1142c4618b2c4882bd699e26645185a3.png) |
+| Purples                    | :ms_purple_potion:            | ![](DIR/afe3d9e7732714e65f29ebd27b49da110b5211fb.png) |
+| Purples                    | :potency_crystal_purple:      | ![](DIR/2bdde57b5d952393dd1bfbbccae05aa6887328d3.png) |
+| Purples                    | :purple_blue_fire:            | ![](DIR/bf7d3a110ac1a015701cab24472ba2fc55683759.png) |
+| Purples                    | :purple_crystals:             | ![](DIR/fffff48cc85865b03011a618efa473bd8579ee58.png) |
+| Purples                    | :purple_dragon:               | ![](DIR/1c618b65077b141cc7a777a0e5605d45aa53999c.png) |
+| Purples                    | :purple_fire:                 | ![](DIR/5bd030081ab5b3cf0b5b66fd262e48429497819c.png) |
+| Purples                    | :purple_heart:                | ![](DIR/3ed86c4a873d750d470195e1d5ffb2196af383ca.png) |
+| Purples                    | :purplecandle:                | ![](DIR/4c267d28457b4517b02faf72dd4a6fa54283c5eb.png) |
+| Purples                    | :purplespark:                 | ![](DIR/b828be58e39211849cdb3d9775278524718584fa.png) |
+| Purples                    | :sparkles_purple:             | ![](DIR/adf620022e6b0c5fdbf68d68f6297347087b69f1.png) |
+| Purples                    | :uwudancedarkpurple:          | ![](DIR/1c9b315d779830e358fba13650775b5ece02157d.gif) |
+| Purples                    | :uwudancepurple:              | ![](DIR/9e6d5af8ea51766b320ff26a4e156232a21ecc53.gif) |
+| Silhouettes                | :cgSilh:                      | ![](DIR/9fdb5d00bf99eaa9ddc4acde45eceb2a8efdd46a.gif) |
+| Sparkle                    | :\_gaysparkle:                | ![](DIR/a87e954e60b50e513491b60c4632b45d713e880f.png) |
+| Sparkle                    | :black_sparkles:              | ![](DIR/2154585c2fbde6948824c178b27e292151392dc4.png) |
+| Sparkle                    | :black_sparkles_outline:      | ![](DIR/c715366628b44f75ea3b168c1b4957b475ab5e66.png) |
+| Sparkle                    | :black_sparkling_heart:       | ![](DIR/f78b9fa4295a704f14708df3da3dfc9d811d4c76.png) |
+| Sparkle                    | :black_sparkling_heart_black: | ![](DIR/e1e56df86eeb9170b65337bfd1a8468714e074ef.png) |
+| Sparkle                    | :black_sparkling_heart_white: | ![](DIR/d54b6222650eac44592d4c04a53e214bb9d5b30c.png) |
+| Sparkle                    | :blobcatsparklyeyes:          | ![](DIR/a47e27b8b67c6cd6c075b0464b1fb68ee58d2f7f.png) |
+| Sparkle                    | :drgn_sparkle:                | ![](DIR/a2a76fa21dd8b31cdb16125902c10c61251ac91f.png) |
+| Sparkle                    | :gaysparkle:                  | ![](DIR/a87e954e60b50e513491b60c4632b45d713e880f.png) |
+| Sparkle                    | :heart_lesbiansparkle:        | ![](DIR/b85799d99a40bf4bbdf35b1bae621c28cdc5001d.png) |
+| Sparkle                    | :heart_sparkles_bisexual:     | ![](DIR/1fc883217adad9d79f0fae0460eda54517e58c94.png) |
+| Sparkle                    | :heart_sparkles_lesbian:      | ![](DIR/b05141c6ebb263c3784a341d63f44f8a3b715f76.png) |
+| Sparkle                    | :heart_sparkles_nonbinary:    | ![](DIR/50d863fbe7264e1242144a94d867ad431f1f9a1e.png) |
+| Sparkle                    | :heart_sparkles_pride:        | ![](DIR/54636ee0a04fcd405a33d59fe476243b1a4e087c.png) |
+| Sparkle                    | :heart_sparkles_trans:        | ![](DIR/162ba3576c638db12e324d1f7c2f15519eed145c.png) |
+| Sparkle                    | :lesbiansparkle:              | ![](DIR/04dc1f36d9d0890778ba3a7884f74689336f7830.gif) |
+| Sparkle                    | :moomin_sparkles:             | ![](DIR/3e57aee3a0772b1d6c4ba5b19d27d48a2b38c63b.png) |
+| Sparkle                    | :ms_sparkling_heart:          | ![](DIR/6b69b1039584baa6cb3e75239531fd64c957b0eb.png) |
+| Sparkle                    | :party_sparkles:              | ![](DIR/b6eaa449899e7c757f3e04b419d9a9bf6f49dc09.png) |
+| Sparkle                    | :pinksparkles:                | ![](DIR/0b96e571a1a10ab2615aa1a1b6e58712039a48b0.png) |
+| Sparkle                    | :purple_heart_sparkle:        | ![](DIR/13985ab58c0fe8651d2a27f3c1e4daa81033c2dd.png) |
+| Sparkle                    | :purple_sparkling_heart:      | ![](DIR/0848a97245acd623ed2ae6a3560a3c6e669ad4e3.png) |
+| Sparkle                    | :rogerspark:                  | ![](DIR/8f25ca836ed623c4e9bf88d1c4d609d2b1c62cb7.png) |
+| Sparkle                    | :sparkles:                    | ![](DIR/592a779418725fdee024c38e1ebaf5dd23c49535.png) |
+| Sparkle                    | :sparkles2:                   | ![](DIR/b18b95f43099333b05c4255cb39ebab7dbec6c75.png) |
+| Sparkle                    | :sparkles_agender:            | ![](DIR/b7fb9842a28e9dd6e20912a152408e19019c1454.png) |
+| Sparkle                    | :sparkles_bi:                 | ![](DIR/e2adb696292a48745bca2d3ed345e1152a50dd16.png) |
+| Sparkle                    | :sparkles_blue:               | ![](DIR/0deee3d4c64eb84951838346e21baea3977f3793.png) |
+| Sparkle                    | :sparkles_cyan:               | ![](DIR/e0c5f343e5f8e108fe587fb992c229300d136832.png) |
+| Sparkle                    | :sparkles_dusk:               | ![](DIR/35019985f7eadd4eb301be619d24df64faea7a1e.png) |
+| Sparkle                    | :sparkles_fiery:              | ![](DIR/7f127c3c85733db4026b09a2188557963cd2245e.png) |
+| Sparkle                    | :sparkles_green:              | ![](DIR/b67976318568a5933302cf46a5c9ba18f84bb7f0.png) |
+| Sparkle                    | :sparkles_indigo:             | ![](DIR/a6cfc75498978fb52b4f11e1f05e1203a650df16.png) |
+| Sparkle                    | :sparkles_kblue:              | ![](DIR/564682c82910dc8206e05364fa7e7637c1045100.png) |
+| Sparkle                    | :sparkles_kgray:              | ![](DIR/34423f770de7a24c61179c9dd3918bdbf411e207.png) |
+| Sparkle                    | :sparkles_kgreen:             | ![](DIR/cc2658cf5cc2e72f52ba326a3745ba88581d8802.png) |
+| Sparkle                    | :sparkles_kirby:              | ![](DIR/41d7b26a8dda8d120af05b1d442c42e916cd6301.png) |
+| Sparkle                    | :sparkles_kred:               | ![](DIR/ac009ac19c05c900767307e0388e003efd9df001.png) |
+| Sparkle                    | :sparkles_kyellow:            | ![](DIR/f9ca9934120c7742b65115b0eddd51e91bfa928f.png) |
+| Sparkle                    | :sparkles_light:              | ![](DIR/d9039c3335a298a3c5c7820f35c570a9bcd075cf.png) |
+| Sparkle                    | :sparkles_midnight:           | ![](DIR/47cb26b18e53831bec542371f644aaa77fe68ab4.png) |
+| Sparkle                    | :sparkles_nb:                 | ![](DIR/d46b9368a3d7eeae2aaef751367445ee1dd9163b.png) |
+| Sparkle                    | :sparkles_orange:             | ![](DIR/6db69b856bb0faa232fc7890043b15721af46e60.png) |
+| Sparkle                    | :sparkles_pan:                | ![](DIR/cf2e017b740bb876850b9b44f35a1beeb23ba8d2.png) |
+| Sparkle                    | :sparkles_pink:               | ![](DIR/b75db02ac5e124dedde8059252d44be2e9adb4ab.png) |
+| Sparkle                    | :sparkles_red:                | ![](DIR/434642c83adbef7618ca4f4d8b27cb84cd8022c1.png) |
+| Sparkle                    | :sparkles_retro:              | ![](DIR/e9f6a9069453ab5bf24f1051c802fe46195fe31c.png) |
+| Sparkle                    | :sparkles_rgb:                | ![](DIR/c999d38ea8b8acd9f1c4405ed3aa7b221be06792.png) |
+| Sparkle                    | :sparkles_splatter:           | ![](DIR/c7ea3fc6539050b52a7ee973887c847100d522ee.png) |
+| Sparkle                    | :sparkles_spoopy:             | ![](DIR/74ed2ab0d3d81ed71c015e42e58162c63376b67d.png) |
+| Sparkle                    | :sparkles_trans:              | ![](DIR/74044550290d152721d5f18b576d28ab012c4ac3.png) |
+| Sparkle                    | :sparkletrans:                | ![](DIR/13a077167954635bfda9042138306fce7930e82a.png) |
+| Sparkle                    | :sparkling:                   | ![](DIR/0ac87b4227bf9124a68afc3c07604df55930b082.gif) |
+| Sparkle                    | :sparkling_heart_black_trans: | ![](DIR/4601e1c8c6b1c4c2f86688ef89834736ab74119c.png) |
+| Sparkle                    | :sparkling_stars:             | ![](DIR/cb46783664008f3244df9a952c91fe4ff5afcc19.gif) |
+| Sparkle                    | :sparkling_trans_heart:       | ![](DIR/a4ddeb6eb167ef27656c130f804667f122383010.png) |
+| Sparkle                    | :transsparkle:                | ![](DIR/c089de10730f026417597c9651d7ca5d1aa45860.gif) |
+| Sparkle                    | :transsparkles:               | ![](DIR/8e739fa9e6e0d3fc9a5149cc341b25acd9d502af.png) |
+| Sparkle                    | :vha_sparklestar:             | ![](DIR/bab7c8d3589dbca0e43cbcca16395cca496ac5fb.png) |
+| Sparkle                    | :walmart_spark:               | ![](DIR/4d6b89dad04438af4c25662b296aee3fbd19b828.png) |
+| Sport                      | :NBA:                         | ![](DIR/58fdbb3f1c54ea4ae3b76a18433ecfc89d309dcc.png) |
+| Stars                      | :LikeAStar:                   | ![](DIR/e77706fd21a51246a152b9c52444496eb4074474.png) |
+| Stars                      | :Peleg:                       | ![](DIR/1a0ad39667aaeef6f10fa7faef0acf142792e0c5.png) |
+| Stars                      | :\_stars:                     | ![](DIR/cb986622750d6975ede421b8e00c4a39c69fad62.png) |
+| Stars                      | :blackStarBlueEdge:           | ![](DIR/fc3fe729789ad6d8783fb2f4394203d5740effc9.png) |
+| Stars                      | :bowie_stardust:              | ![](DIR/9d458567bb774cf2157b0a46f10e5588c5ffe269.png) |
+| Stars                      | :cS:                          | ![](DIR/94ba88f1552acdc4218138f2cc15be4b5d67da61.gif) |
+| Stars                      | :empty_star:                  | ![](DIR/83ae0cbd88579b23f9ce25b38a17d7b3b8b8fec8.png) |
+| Stars                      | :goose_star:                  | ![](DIR/1c8f38b54814592e4e2db6cb7bfdf7052008822b.png) |
+| Stars                      | :l_S:                         | ![](DIR/767f9a1813f3af932994fddf7b41d8143b53802c.png) |
+| Stars                      | :pSt:                         | ![](DIR/63f3c57e6bc9972346e7338408b245069b7f26ad.png) |
+| Stars                      | :piS:                         | ![](DIR/6c35a36d74f752a6a0c8dafc81fde580ad7d0022.png) |
+| Stars                      | :pink_moon_and_stars:         | ![](DIR/cb23563dd4ba540c27aa7d69e19c5b51cf9cac6f.png) |
+| Stars                      | :rainbow_star:                | ![](DIR/50bb9ac18720713229849521c607a2f81845a000.png) |
+| Stars                      | :redstar:                     | ![](DIR/ca8b042347c4da426f037accd2dcd1441a9d1c3b.png) |
+| Stars                      | :sgStar:                      | ![](DIR/2ba0b5d9f12631b0a248659945827617df7a9e80.png) |
+| Stars                      | :shiny_star:                  | ![](DIR/4c4fb36620b451acff96892ebe97442b26199afe.png) |
+| Stars                      | :shooting_star:               | ![](DIR/75d9725bf093535e029dcb0d3af5f165dcb15ecb.png) |
+| Stars                      | :slbStar:                     | ![](DIR/767f9a1813f3af932994fddf7b41d8143b53802c.png) |
+| Stars                      | :socialiststar:               | ![](DIR/04c00e9847b0ebafb57615bb23ea073c89fc441b.png) |
+| Stars                      | :specialRedStar:              | ![](DIR/5fd07265ad3ae1991c1676bd90b4552bcdf4f909.png) |
+| Stars                      | :spuStar:                     | ![](DIR/63f3c57e6bc9972346e7338408b245069b7f26ad.png) |
+| Stars                      | :starCat:                     | ![](DIR/95a5932d8fd7a20212d1b429f4cca8beabacc555.png) |
+| Stars                      | :star_empty:                  | ![](DIR/cbe1b7c091261e1cfe7b31a993473abc2c2a3683.png) |
+| Stars                      | :star_solid:                  | ![](DIR/47a93726225a95fa2f76fe9197c3fb946659b188.png) |
+| Stars                      | :stardewcat:                  | ![](DIR/76979ea6bbb538b1840d073c872e2c400aa8f7d5.png) |
+| Stars                      | :starfish:                    | ![](DIR/7ce5ee9756d1f8677dfe824ecadf50d82555f6f5.png) |
+| Stars                      | :think_starry_eyes:           | ![](DIR/06a1e40a75ac14c3be4ff6f9b2c49b56ba1ecdf9.png) |
+| Stars                      | :toootStar:                   | ![](DIR/b1965430a3434699180c12b8572d942263788f55.png) |
+| Stars                      | :veristar:                    | ![](DIR/2f345c97a561cf1b610e40a6f626d0038c57230d.png) |
+| Stars                      | :vg_mario64_star:             | ![](DIR/05e02ff6d4519da4b1a40417555b36b61e23d904.gif) |
+| Stars                      | :zS:                          | ![](DIR/767f9a1813f3af932994fddf7b41d8143b53802c.png) |
+| Symbols                    | :AidsAwar:                    | ![](DIR/c0f788f17cd92aaa67e51c5bafbd5ad362609e4d.png) |
+| Symbols                    | :ColInf:                      | ![](DIR/422133bdcb7aeb21276c47e7f2f81ec3fd031cd4.png) |
+| Symbols                    | :Eternity:                    | ![](DIR/76fdf4b871416d56bf6fa932f4487ee7aa709076.png) |
+| Symbols                    | :W_Wiz:                       | ![](DIR/3e9ba660144586cb2bea40d8fb0c82d48e7ad266.png) |
+| Symbols                    | :cc:                          | ![](DIR/24174459d01d2684cdda72cc6f52e6b5542e1952.png) |
+| Symbols                    | :commie:                      | ![](DIR/6b8f682698e601e6940e28be58794bc03c548774.png) |
+| Symbols                    | :comrade:                     | ![](DIR/0b361e4b0fd00acdb552885ba5a3d107455f9196.png) |
+| Symbols                    | :criticalMass:                | ![](DIR/3c2b699264dd35261fb4388f59d96f953c07e271.png) |
+| Symbols                    | :duckduckgo:                  | ![](DIR/2e72495b55ee59fbc4a83ba69ffbc21d067c476e.png) |
+| Symbols                    | :fuckcopyright:               | ![](DIR/c5694d47e95afae506a591f1c4fa2097cb51f93c.png) |
+| Symbols                    | :link:                        | ![](DIR/64c67cbc79a28beec48ad2ca2c752d2db540f2ac.png) |
+| Symbols                    | :loading:                     | ![](DIR/d0007b4c2d7a057b2266739667db7c4e43b78a9c.png) |
+| Symbols                    | :neverEnding:                 | ![](DIR/d186c138cb1baadc5bf908e2627429e2e9876405.png) |
+| Symbols                    | :promoted:                    | ![](DIR/da37a0bfb5645dc97298e543d930af581807e1b6.png) |
+| Symbols                    | :sys_link:                    | ![](DIR/aecd423c2fc4b3fff5c995805aa828a491bd9b7c.png) |
+| Symbols                    | :tiktok:                      | ![](DIR/febcc6527ee2fab1ced5993042b836e74ac9575f.png) |
+| Symbols                    | :trans_comm:                  | ![](DIR/27614b92669eb02f19c7de88c2595332db3bcd6e.png) |
+| Symbols                    | :womRi:                       | ![](DIR/541ec3220fe8c228deda6ef5533c838abaec5baa.png) |
+| Tech                       | :battery_empty:               | ![](DIR/75066db79aa620b5fcebdaaa204ebdf5e6b8e41c.png) |
+| Tech                       | :battery_medium:              | ![](DIR/bc3c4e2eee26ab8b757a8c9a7047e0ee02d04c1a.png) |
+| Tech                       | :clippy:                      | ![](DIR/5ef65087dcfe62f8eab06c9dffe38251f57f4424.png) |
+| Tech                       | :firefox:                     | ![](DIR/e3389737ad561ea123e4b18612df35a5b0d477f5.png) |
+| Tech                       | :k8s:                         | ![](DIR/5de1b9f47315fef24deebef8d249a30b817760c8.png) |
+| Tech                       | :pyconil:                     | ![](DIR/15c349c7f2105629b59e08f72c57444d770132eb.png) |
+| Tech                       | :python:                      | ![](DIR/29edb6354819dfc4f4703399b70f59698536fd60.png) |
+| Tech                       | :tux:                         | ![](DIR/cd63ea00fdfd03a12e7090471efa696548c939f7.png) |
+| Tech                       | :ubuntu_logo:                 | ![](DIR/2513fd033841d787140ac05e46f528a02de0c53e.png) |
+| Text                       | :oof:                         | ![](DIR/87c7be46c9969c4492da37f07568884b03f2ecf7.png) |
+| TomerAshur                 | :battery_low:                 | ![](DIR/ff21ed883d971572b47c814aa066a9374cf0b10c.png) |
+| Tooot.im: Keyboard         | :f_key:                       | ![](DIR/2449728566e5353348c40bcae9b37f7e025bf2fe.png) |
+| Tooot.im: Keyboard         | :ms_keyboard:                 | ![](DIR/6def653bdade3d34e3561da32619c6e9866ea2b9.png) |
+| Tooot.im: Keyboard         | :touhou_key_c:                | ![](DIR/09e8fd71ce9b426aaf75308f3f602f06ae0d43d1.png) |
+| Tooot.im: Keyboard         | :touhou_key_down:             | ![](DIR/42826137611b8b90ca42a7a36ace38319489cbdb.png) |
+| Tooot.im: Keyboard         | :touhou_key_left:             | ![](DIR/1069aea1c59d668bd06c3a9124cd3f40c770185c.png) |
+| Tooot.im: Keyboard         | :touhou_key_right:            | ![](DIR/45f094f99c122377d39d4f71e6da62ddf6f5ff0e.png) |
+| Tooot.im: Keyboard         | :touhou_key_shift:            | ![](DIR/3fb0a81b1db0493b73f9ef2a2160dc5c2721dd88.png) |
+| Tooot.im: Keyboard         | :touhou_key_up:               | ![](DIR/2a18f68d83e944aeee6ee76cf9d7d5f24726145c.png) |
+| Tooot.im: Keyboard         | :touhou_key_x:                | ![](DIR/4bd263960c3aef77f66961e13c84c2e184e6dbb6.png) |
+| Tooot.im: Keyboard         | :touhou_key_z:                | ![](DIR/4b38082a989b015ff2cb31926ea6f3cbc51147ca.png) |
+| Tooot.im: Questions        | :blobmojiquestion:            | ![](DIR/df00e1668a3c4d171b60ea251f7fe9a977b346b1.png) |
+| Tooot.im: Questions        | :ms_exclamation_question:     | ![](DIR/f7d94160a694b38e527cf246c5a43b1cd17aeadc.png) |
+| Tooot.im: Questions        | :pinkquestion:                | ![](DIR/45433f73c90551a51842422cb57ab9007f6224ae.png) |
+| Tooot.im: Questions        | :pinkquestions:               | ![](DIR/d22c9d81810718670daf0b950056238547599c0b.png) |
+| Tooot.im: Questions        | :question_block:              | ![](DIR/519021286497f78778d2a2a800dbb56b197905bd.png) |
+| Twitter                    | :deadbird:                    | ![](DIR/d6f048c244745e9041ed01bb073307e81dc552e7.png) |
+| Twitter                    | :twitter:                     | ![](DIR/8c1db7d22e7fa771d3f52d34c507f0fb2eb7d7b6.png) |
+| Verified                   | :Elsa:                        | ![](DIR/5ba29d1867847ef26cf51a7d08a6ca7eccb85366.png) |
+| Verified                   | :Lychee_verified:             | ![](DIR/42c9422c872a90de985e32582fb6c2fd64726d5e.png) |
+| Verified                   | :Y_Verified:                  | ![](DIR/f3669d7e97c348e73656049d23b608e25841791d.png) |
+| Verified                   | :bisV:                        | ![](DIR/f5027cd3780332952d950caba447432edc29ac9b.png) |
+| Verified                   | :black_verified:              | ![](DIR/4b2158017228dbdad4df955cc1d3bbc2eb82fd93.png) |
+| Verified                   | :blue_questionMark:           | ![](DIR/1522d739b88c4ddf7ee24c09a8f47c1d8158203a.png) |
+| Verified                   | :bnVerified:                  | ![](DIR/27f249946ce4537e414d790255bc8e3110a8236a.png) |
+| Verified                   | :bqv:                         | ![](DIR/1522d739b88c4ddf7ee24c09a8f47c1d8158203a.png) |
+| Verified                   | :chCV:                        | ![](DIR/1e90c4dc18218dd45f5fea14ebf2489188708fcf.gif) |
+| Verified                   | :deepPurple_verified:         | ![](DIR/24d7565ef6cb13015a51f401d1dae69a6f8eccb7.png) |
+| Verified                   | :green_verified:              | ![](DIR/194eb61962c6554a61e64c4565690d9a5d008b5e.png) |
+| Verified                   | :notVerified:                 | ![](DIR/27f249946ce4537e414d790255bc8e3110a8236a.png) |
+| Verified                   | :orange_verified:             | ![](DIR/d6fbb687755d77bac0ba3abe4f8e213fddcacdd4.png) |
+| Verified                   | :pinkDots_verified:           | ![](DIR/a732a549f27fc912242ec612e8f954309bd8a01c.png) |
+| Verified                   | :pink_verified:               | ![](DIR/25694199fe8349b0d3962392f85b9ec846f2ddf4.png) |
+| Verified                   | :queer_valid:                 | ![](DIR/e517d4f5c10be52b69939159d055d62f1cc6916b.png) |
+| Verified                   | :red_verified:                | ![](DIR/5fe4b7a9835371509f8e3eefb18ec156f70c51d4.png) |
+| Verified                   | :rnVerified:                  | ![](DIR/c33921199819948f1beecbb0966aeb41b0c02c90.png) |
+| Verified                   | :sea_verified:                | ![](DIR/2cd764201a09c92fa4e705892d25e5a3301af085.png) |
+| Verified                   | :sticker_coffeevied:          | ![](DIR/d3a421fef242759cdf0207e032d9576574039165.png) |
+| Verified                   | :t_ver:                       | ![](DIR/085edae44c52dc53eaa317faaf7c95635aafa852.png) |
+| Verified                   | :trans_verified:              | ![](DIR/085edae44c52dc53eaa317faaf7c95635aafa852.png) |
+| Verified                   | :verified:                    | ![](DIR/cdcac341dbd67215287c4d66f07c3473d8e95bb1.png) |
+| Verified                   | :verified_flashing:           | ![](DIR/11081df10c18c3a7a0ea277ca0fc1758d5944826.png) |
+| Verified                   | :white_verified:              | ![](DIR/8d06277d146dcd3b8830a190eb861c97f3df8723.png) |
+| Verified                   | :xbVerified:                  | ![](DIR/8c3796f7bf29e67e362cd66c395f0ef9911ae23b.png) |
+| blobs                      | :ablobcatangel:               | ![](DIR/6dbb18322182760c87630ebd8018e532556931b7.png) |
+| blobs                      | :ablobcatbongo:               | ![](DIR/2fe888bc7cc00f4eed32fd48d9ffcd18f8d3813c.png) |
+| blobs                      | :ablobcatbongotwitter:        | ![](DIR/e483d8a52d3e0e82403515fc3a64b433557994da.gif) |
+| blobs                      | :ablobcatwave:                | ![](DIR/21f12b4632efc6cceb92ae62474e582fafd57147.png) |
+| blobs                      | :blobCatShock:                | ![](DIR/0827cf3c307f482969abd0eda1aeca18f8eb4414.png) |
+| blobs                      | :blob_cat_ohnoes:             | ![](DIR/886c9191a226e85d3e3a38da3b60f000f794fe87.png) |
+| blobs                      | :blobaviator:                 | ![](DIR/e61409c9e956e3a78442499fee28ebab3c9c2f0e.png) |
+| blobs                      | :blobaww:                     | ![](DIR/c05950fdd3153e043c9627ed2e1bb87b0212c627.png) |
+| blobs                      | :blobcat:                     | ![](DIR/f78cc70a1783d5d9204fcac38a7d0aebf403a17a.png) |
+| blobs                      | :blobcatdrool:                | ![](DIR/af1176fee13194441c972c625a6332feb57e33f6.png) |
+| blobs                      | :blobcatheart:                | ![](DIR/25500b47039b67595609b7ffa195d9a6df48d96a.png) |
+| blobs                      | :blobcathug:                  | ![](DIR/06b8cf943a5e1a11b5275ee59579e10e39a110e8.png) |
+| blobs                      | :blobcathyper2:               | ![](DIR/f8288908c6482242414e7bd146ed021a72f31361.png) |
+| blobs                      | :blobcatknife:                | ![](DIR/775a8b0501f281d0d0305173a97022c935a61847.png) |
+| blobs                      | :blobcatpats:                 | ![](DIR/19fcdb2aacab93636c780fc0b37dd054750d557f.png) |
+| blobs                      | :blobcatsleep:                | ![](DIR/850d5b4f88c80f903f9bd54bda451ddbad3f6b4a.png) |
+| blobs                      | :blobcatsleepless:            | ![](DIR/2290f4321ff181c09d50bb67890f6f898009e74b.png) |
+| blobs                      | :blobcatspace:                | ![](DIR/9da8c0495fed8776564f88d076ad21255da300d0.png) |
+| blobs                      | :blobcatsweat:                | ![](DIR/536af6b34c8f644486f6d6b67afa8da2b49072df.png) |
+| blobs                      | :blobcatthink:                | ![](DIR/78246500aa6b9a196f97fc55aa9dee1796312d1e.png) |
+| blobs                      | :blobcatwavereverse:          | ![](DIR/e0473a6841cf567a00f835ca0a338249e06f1ffe.png) |
+| blobs                      | :blobheart:                   | ![](DIR/0054021a81d01e11d8a456ab16a9467647072a26.png) |
+| blobs                      | :blobheartcat:                | ![](DIR/a61da9364fe426a9791b07bc9c0f12c2444fae18.png) |
+| blobs                      | :blobheartraccoon:            | ![](DIR/6c20be0a6760cac9aba6e7a6432681c308b05411.png) |
+| blobs                      | :blobnomcookie:               | ![](DIR/723a1eef3e82fc0f7300890a2f158b7c5dbbf198.png) |
+| blobs                      | :blobpats:                    | ![](DIR/1f92f8fb54715a2d05bb298f7df7dea133d9234d.png) |
+| blobs                      | :blobsmile:                   | ![](DIR/c31c02731b730b609db0e6762fe78c1a3c007061.png) |
+| blobs                      | :pusheenblob:                 | ![](DIR/0d4aa928b5cde67153c8ff0dd2237ded2d411b6d.png) |
+| blobs                      | :rainblob:                    | ![](DIR/9e655487d7d66618b991137c225d4e8e56fd7bbb.png) |
+| flags                      | :BiFl:                        | ![](DIR/e57f63eaf64549dd4bd560a04eb279bd8a8b945a.png) |
+| flags                      | :RaFl:                        | ![](DIR/e596b356fe9b850d6c752cbe89feec21cf9bedfe.png) |
+| flags                      | :bisexual:                    | ![](DIR/3a40d4ce1c96b09a34589fb2c77497f56ccd3e46.png) |
+| flags                      | :free_Belarus:                | ![](DIR/b59093a5a319e02f20cbcf01790d361f6c4a924c.png) |
+| flags                      | :polypan:                     | ![](DIR/7b0a0d31a0ba7fe678535a99831926e9c7f159f3.png) |
+| flags                      | :pride:                       | ![](DIR/fa613b2d953cac87dd110ab51506f723681c541a.png) |
+| flags                      | :trans:                       | ![](DIR/31eae0e404dc17ce8e800399b8ddecd884d0d25b.png) |
+| hearts                     | :BlobhajPrideHeart:           | ![](DIR/4fb281b24a3479235d47b59349581dca43171151.png) |
+| hearts                     | :BlobhajTinyHeart:            | ![](DIR/4c8089d28f1811df3b4a89aa887ba8332efb42f3.png) |
+| hearts                     | :BlobhajTransPrideHeart:      | ![](DIR/57c60ca6e9549ea983e4a3d5f8376f32de4da2ca.png) |
+| hearts                     | :QueerCatHeart_Agender:       | ![](DIR/709555b60473cac9f371449e339d57e1e5b1dbb7.png) |
+| hearts                     | :QueerCatHeart_Trans:         | ![](DIR/e47f01ba2bf284046725fcb4fd8e224881688664.png) |
+| hearts                     | :ablobcatheart:               | ![](DIR/d9c207e64159fabeb3ebc354d7b901f24469860c.png) |
+| hearts                     | :ablobcatheartbroken:         | ![](DIR/8e9b3baaa22e9f0e20a068d1087341928e7782a8.png) |
+| hearts                     | :agooglehearts:               | ![](DIR/ba2d9221fd7a9542d333f065c9160f937edec839.png) |
+| hearts                     | :anarchoheart2:               | ![](DIR/c56207554a50f7c2b3d3561f64b48cce7d771cb7.png) |
+| hearts                     | :blobcatheartbroken:          | ![](DIR/3170c02a2241412453d7df08fd050009ecf6f40c.png) |
+| hearts                     | :blobcathearthug:             | ![](DIR/ebeee5e996c1055075ef59d646af4efb13bf6698.png) |
+| hearts                     | :blobcatkissheart:            | ![](DIR/506706ccdda4cec58623d10a1b05f37739c90006.png) |
+| hearts                     | :blobfoxheart:                | ![](DIR/8adcffcba4840bf46ef7c2101eb89f86b6a6a830.png) |
+| hearts                     | :blobhearteyes:               | ![](DIR/3a79b60c5f762ce81c513a91c3c10e881ceb21a5.png) |
+| hearts                     | :blobhearteyesa:              | ![](DIR/95da53cb5196bcfbba4e487afb114a80ba42e8bf.png) |
+| hearts                     | :celtransheart:               | ![](DIR/1867430031acf80bfd0b1b2c34e9751a85ff5c76.gif) |
+| hearts                     | :cybre_heart_pink:            | ![](DIR/787d85fa81552dbd1b631fbef10aea71a13be09e.png) |
+| hearts                     | :disqheart:                   | ![](DIR/1cb8f775f0aafae36f1e4e0218e49082e1373462.png) |
+| hearts                     | :flan_hearts:                 | ![](DIR/b89aae975fdd5732c10776147b8e64e1d3ce1f39.png) |
+| hearts                     | :heart_ace:                   | ![](DIR/5c8c5479781ee4ea7d46fd1fde82018899340227.png) |
+| hearts                     | :heart_agender:               | ![](DIR/b63b76d78bee252af91b2982d18545631f7c4113.png) |
+| hearts                     | :heart_aro:                   | ![](DIR/118ee50cff5f2b364d0eccf317b62f1154aa447f.png) |
+| hearts                     | :heart_as:                    | ![](DIR/5c885c6ef4945d0e9a1458e1df4b40e0a0ca5503.png) |
+| hearts                     | :heart_asexual:               | ![](DIR/6950e225fc001bebb72e5b2bf77af4ee833db7ec.png) |
+| hearts                     | :heart_bigender:              | ![](DIR/3fbd6be9a1ecf75a602808c3fd9cdf39e4f8291e.png) |
+| hearts                     | :heart_cybre_a11ce1:          | ![](DIR/f3c2e8e480069926e0acfeed93986e76013c02e3.png) |
+| hearts                     | :heart_demiboy:               | ![](DIR/2f2d29f030e94a19e60595abd4e7c2f15c4c76a2.png) |
+| hearts                     | :heart_demigirl:              | ![](DIR/5aab1851d57ae91da47013cfa8055899358a1f30.png) |
+| hearts                     | :heart_eyes_cat_bi:           | ![](DIR/ba57cb939475f51d49dfd5dffaaee97c6361fbc9.png) |
+| hearts                     | :heart_eyes_cat_lesb:         | ![](DIR/1b30f4f2338a59a624281fac78c6a96a70a1cbbf.png) |
+| hearts                     | :heart_eyes_cat_trans:        | ![](DIR/29168e7a031885be85a2bc1aba7fbcb62b42fd6d.png) |
+| hearts                     | :heart_genderfluid:           | ![](DIR/86806cf6b15a202f77d137799a7cde4cc1c33718.png) |
+| hearts                     | :heart_is:                    | ![](DIR/4e5dbb75320c31dafca5b589701f582eefab7563.png) |
+| hearts                     | :heart_lesb:                  | ![](DIR/2b6079a2527ce72faec65ebfba0de915b31c03c1.png) |
+| hearts                     | :heart_lesbian:               | ![](DIR/b08c7bc2389f1f9b4e5e85f7c3ce1898acd15a63.png) |
+| hearts                     | :heart_rainbow:               | ![](DIR/f491871ba9fb63137014d2b48da7cabeda849425.png) |
+| hearts                     | :heartcyber:                  | ![](DIR/8f59d09600d22b69e39c69404b5fe00144c744d6.png) |
+| hearts                     | :heartlightgreen:             | ![](DIR/b62e1ee05b2cd6825a64ff85d34f3c41f3bc1c79.png) |
+| hearts                     | :heartnb:                     | ![](DIR/bac7477db84645748fe0643140b7cdf889ad21dc.png) |
+| hearts                     | :heartorange:                 | ![](DIR/a391a60cf7e6c816e761983043f493d4c3780c95.png) |
+| hearts                     | :heartpink:                   | ![](DIR/49c632da96d12aab1d250881ca3bf1f7ed4dadf6.png) |
+| hearts                     | :heartpostleft:               | ![](DIR/e32175100722b36d06f6852c51e58821aca1659e.png) |
+| hearts                     | :heartpride:                  | ![](DIR/7934561420541af24295a07414064c64cdcc506e.png) |
+| hearts                     | :heartpurple:                 | ![](DIR/a07508bf67d192a9d5d7a163bb3dbaf02ab371d3.png) |
+| hearts                     | :heartred:                    | ![](DIR/96ee5681649f06c4e34658e229bdbe4d0ae5bff0.png) |
+| hearts                     | :hearts_swirl_lesbian:        | ![](DIR/136355abc92c1887f12e0a9217132d40f3892f3e.png) |
+| hearts                     | :hearttrans:                  | ![](DIR/7ab4210ff17ffbea97e4bb2cf5206e048217e5d3.png) |
+| hearts                     | :meowheart:                   | ![](DIR/a61da9364fe426a9791b07bc9c0f12c2444fae18.png) |
+| hearts                     | :miku_heart:                  | ![](DIR/46cf1cf74188115a325db4e34d3f363e36a86d1b.png) |
+| hearts                     | :nobeko_heart:                | ![](DIR/7d647865374cdd9f5361068488feba39da80099f.png) |
+| hearts                     | :pixelheart:                  | ![](DIR/a7d44ced8e18f82244bd0fb8adac1c77cb423d6f.png) |
+| hearts                     | :plural_heart:                | ![](DIR/90d32116fbdf139cd2fd5f6a322be20272c705af.png) |
+| hearts                     | :rainbow_heart:               | ![](DIR/6b85737d92326d4612bc1e640440e9916d1c6d91.png) |
+| tooot.im                   | :Hugging_2:                   | ![](DIR/41e3751b7ff1b708df89123bfa25cacd32e19a50.png) |
+| tooot.im                   | :Mstrawberry:                 | ![](DIR/298edf202887dc495d3e8a0f18d379ced0a6fbf5.png) |
+| tooot.im                   | :Strawberry:                  | ![](DIR/4d14827d4e0cbb4af6f20686e9b730635901f3fe.png) |
+| tooot.im                   | :Strawberry_Jump:             | ![](DIR/8f960206404177b847bf9cede73c415dd5d7eb6c.gif) |
+| tooot.im                   | :Toootim_Love:                | ![](DIR/a8e22c7f016dd27d2d47a32b419ee02fe90c87da.png) |
+| tooot.im                   | :Toootim_Mascot:              | ![](DIR/34da798b8cc6263ceb2f486c6efa7763384e1898.png) |
+| tooot.im                   | :blobcatnomstrawberry:        | ![](DIR/1036d0a88a46768c50ffdc0a782ca4dbacccb983.png) |
+| tooot.im                   | :boker:                       | ![](DIR/59c4b932e00a72f654a26ccb8e933b69223a4a4d.gif) |
+| tooot.im                   | :chocolate_strawberry:        | ![](DIR/72f78482a3e0e2b3195679ac7a7c1678f63acc05.png) |
+| tooot.im                   | :fuckThePolice:               | ![](DIR/41064b0874519d9aa56d7a8f69c70ef313e1ec22.png) |
+| tooot.im                   | :krem:                        | ![](DIR/5ec4baef57b063d52f381031ecf28ac840804663.png) |
+| tooot.im                   | :mastoot:                     | ![](DIR/dcf1f7ccd644f6de064e8c83c1689043b3783355.png) |
+| tooot.im                   | :strawberry1:                 | ![](DIR/5781577e1d7cbf8c8dd25afee5a74d9610faefaf.png) |
+| tooot.im                   | :strawberry_Reno_A:           | ![](DIR/64834b61b266d19c3069736098a96e32627973b1.png) |
+| tooot.im                   | :strawberry_TSFruits:         | ![](DIR/9a57b0a212ec099f0a49a5ac2c8a488e21029aeb.png) |
+| tooot.im                   | :strawberry_Vincent_Le_Moign: | ![](DIR/594926d994c94716d88e8b6243125ad13357fa51.png) |
+| tooot.im                   | :strawberry_box_Lima_Studio:  | ![](DIR/1cb6fbb4648277e50839ed0c9616d17d1864f125.png) |
+| tooot.im: Gaming           | :RainbowLink:                 | ![](DIR/5e3590eab398253466d2e2fd36567b9c66eb03f6.png) |
+| tooot.im: Gaming           | :amariokartbowser:            | ![](DIR/0298e304b449581c0ca746321a177a43a893fe28.png) |
+| tooot.im: Gaming           | :amariokartdk:                | ![](DIR/cc65f91d02be58a54c584fc9a23e4d1c58e9d2cd.png) |
+| tooot.im: Gaming           | :amariokartluigi:             | ![](DIR/ae90e31dd4d7fc08d6451b2d81fa68eb08ae5c07.png) |
+| tooot.im: Gaming           | :amariokartprincess:          | ![](DIR/1901597bee18b7500b1575ca0a13cdd4356dfc6c.png) |
+| tooot.im: Gaming           | :amariokartyoshi:             | ![](DIR/fee78c0171b3585b4eabc83594c1e59aa15d3a6e.png) |
+| tooot.im: Gaming           | :blobcatgamer:                | ![](DIR/423e6b9a35141e6d382552f34d57b8be0f3e4313.png) |
+| tooot.im: Gaming           | :blobcatgamer2:               | ![](DIR/4fe32407c41f78c1d417f1dbb0a0d748d18a5a6f.png) |
+| tooot.im: Gaming           | :blobgamer:                   | ![](DIR/4f0e119942438ff69e551638ccd41429916a163f.png) |
+| tooot.im: Gaming           | :flan_gamer:                  | ![](DIR/c331d8842801df0bef475682b5fc835f5cf1be12.png) |
+| tooot.im: Gaming           | :gamecontroller:              | ![](DIR/18215bd7002091bae21078811fb0bb9fce105186.png) |
+| tooot.im: Gaming           | :gamepad:                     | ![](DIR/25fc3ae55db53ca096900cbd683d71b750d671b6.png) |
+| tooot.im: Gaming           | :legendarylink:               | ![](DIR/a3a991a8a2b69c26500421c25afca3c23a899d54.png) |
+| tooot.im: Gaming           | :mario:                       | ![](DIR/777b89e3e0418e2ba5a910365ba2177a684b502b.png) |
+| tooot.im: Gaming           | :mario_flower:                | ![](DIR/dccd9d73eaf1d6c2c44aab1cb46d538c588a332b.png) |
+| tooot.im: Gaming           | :mario_jump:                  | ![](DIR/5208cb0118e72dce50b4b5de1bc8a175dd0aa88b.png) |
+| tooot.im: Gaming           | :mario_kart_blue_shell:       | ![](DIR/859546f4a364070d7ceb3845f3e5cb4f14bac8fc.png) |
+| tooot.im: Gaming           | :mario_mushroom:              | ![](DIR/3cfb4e9368e93cf7f151c8fc16d3cca5b8275e34.png) |
+| tooot.im: Gaming           | :mario_star:                  | ![](DIR/6fd221bbe6b7040fafdc96e2772ca43d36c9d242.png) |
+| tooot.im: Gaming           | :mk_mario:                    | ![](DIR/9be51615f3f2a031fef2eccd0ce8b68200602649.png) |
+| tooot.im: Gaming           | :nes_link:                    | ![](DIR/5088bb3a158f930a6d7b83da22ea9dd41e869d86.png) |
+| tooot.im: Gaming           | :nes_link_l:                  | ![](DIR/3ec71e6d3bc73500cc97dd4ecccbf346a00c0c89.png) |
+| tooot.im: Gaming           | :nes_link_r:                  | ![](DIR/4500000cf5d70e6b669c7b0f78460175e2a531d0.png) |
+| tooot.im: Gaming           | :nes_link_u:                  | ![](DIR/d0217f187337f63e34af477f1afb3dd107af0afd.png) |
+| tooot.im: Gaming           | :pacmanblinky:                | ![](DIR/04d63c9c91b71eca0a95de1b2f83b4153ddb1d73.png) |
+| tooot.im: Gaming           | :triforce:                    | ![](DIR/d25013f04175dfec45f50d4165c87ffb90d7ab98.png) |
+| tooot.im: Gaming           | :zelda:                       | ![](DIR/9eb5248ef1199ea82efda4475dbd285223cd6121.png) |
+| tooot.im: Gaming           | :zlink:                       | ![](DIR/07292bef359d734f9d8c03fd46fcef473df01847.png) |
+| tooot.im: Party            | :Balloons:                    | ![](DIR/e8e83115ffee341a929508d585be71ccef9647e5.gif) |
+| tooot.im: Party            | :DuckDance_32:                | ![](DIR/e6fad4a042ce0649488bc603d3103990fc1befaf.png) |
+| tooot.im: Party            | :aCoronaDance:                | ![](DIR/107bc1ff721c928f5961a5c77b74f3d8afee9f8a.gif) |
+| tooot.im: Party            | :amarioluigidance:            | ![](DIR/ea1f9156171440f196359f3759e3a07c71c8ec15.png) |
+| tooot.im: Party            | :amongUsDance:                | ![](DIR/8d38e7b52169ec6a393aa0da8a4bb627c92d8a79.gif) |
+| tooot.im: Party            | :bunnydance:                  | ![](DIR/06b69e2b0bb172e0be386437e12c55fd98844681.gif) |
+| tooot.im: Party            | :dance:                       | ![](DIR/2becde77eb21989ae737b5efaab8b508c7b770aa.png) |
+| tooot.im: Party            | :ferrisdance:                 | ![](DIR/f14c5ba2d1d2c1c4568c09f56831010395978b51.png) |
+| tooot.im: Party            | :hamster_dance:               | ![](DIR/bc802612bba9916d40a2d1a1202548b32fc8f25b.gif) |
+| tooot.im: Party            | :hk_dance:                    | ![](DIR/bf16c81477836628865e32a33c67696024dba211.gif) |
+| tooot.im: Party            | :megadance:                   | ![](DIR/89392eb0ede78cceb15eb9c94aef096651b5ea02.png) |
+| tooot.im: Party            | :pikachuDance:                | ![](DIR/51cae1d2331c2c0ff8bfbd78ebf92b7f7208fd8b.png) |
+| tooot.im: Party            | :pusheen_dancing:             | ![](DIR/d90345c408e778c9f49648e561c5abae8cc13d88.gif) |
+| tooot.im: Party            | :rainbowdance:                | ![](DIR/da25f240a501ad55857bec2b10f6598466b3248a.png) |
+| tooot.im: Party            | :ratdance:                    | ![](DIR/aea415b6485e9787904e21f8e9a95174c8d95a99.gif) |
+| tooot.im: Party            | :rickdance:                   | ![](DIR/0878241662b426de7461456615b40b4c8d66e9de.gif) |
+| tooot.im: Party            | :spongebob_staydance:         | ![](DIR/06cfd16da73651573486137c4c04349599996b44.gif) |
+| tooot.im: Party            | :sticker_dancingelephant:     | ![](DIR/e4ed2c099bd492b23f8572fe96805af81db2dc39.png) |
+| tooot.im: Party            | :tapdance:                    | ![](DIR/6fddfaedabde8fe1f6778f0fd0a614d2ba4775b2.png) |
+| tooot.im: Soni Sokell Pack | :str:                         | ![](DIR/1c8bb0a04c4f6dd7bdc9e5cafa2d79bc15e96bbd.png) |
+| tooot.im: Soni Sokell Pack | :strawberry_astonished:       | ![](DIR/fc9ecf33d496699f4c3c6f0ce776953176ac319e.png) |
+| tooot.im: Soni Sokell Pack | :strawberry_cold:             | ![](DIR/e402728c0b739115fb483ed0456d8d63ab9002ea.png) |
+| tooot.im: Soni Sokell Pack | :strawberry_crying:           | ![](DIR/df5ac5bd03c4a1ed2a3de6b172f2a9494687ac97.png) |
+| tooot.im: Soni Sokell Pack | :strawberry_dizzy:            | ![](DIR/4e939ae1bc10cc965463162c7a0b5ca52a74f39d.png) |
+| tooot.im: Soni Sokell Pack | :strawberry_nauseated:        | ![](DIR/6731c0c4ec5886db6c4c72ef858b5c2b4105913c.png) |
+| tooot.im: Soni Sokell Pack | :strawberry_pleading:         | ![](DIR/c638f33bb74a96dc908defa2fb8a9c691d2fbfb1.png) |
+| tooot.im: Soni Sokell Pack | :strawberry_pouting:          | ![](DIR/3f8e00a567c2258b74e68aecf4c9ddf4a0195795.png) |
+| tooot.im: Soni Sokell Pack | :strawberry_sick:             | ![](DIR/2a6abc0ea715248bbc1944aeb2e2acda2bf4c99f.png) |
+| tooot.im: Soni Sokell Pack | :strawberry_smiling:          | ![](DIR/5ceb61a044a252be58dab28647eb8d4c41cd23b0.png) |
+| אנרכיה                     | :acab:                        | ![](DIR/d353ff92c2d586a44675e1751fcf8efc96b3d5d0.png) |
+| אנרכיה                     | :anarchismhebrew:             | ![](DIR/3dbaa5cab03e4e2075c227b700114ae63590ba03.png) |
+| אנרכיה                     | :anarchismred:                | ![](DIR/b3c66fcb839d4a6a25f77e1443d7147e7582c61c.png) |
+| אנרכיה                     | :anarchy:                     | ![](DIR/521d3f7be8c7069f5c14a3cc5dfaa85ac58fe2ed.png) |
+| אנרכיה                     | :anartrans_symbol_black:      | ![](DIR/ff4240b9d2843672fcec1d7803e982c9591189d6.png) |
+| אנרכיה                     | :ancom:                       | ![](DIR/84011680ad8f5ae9f4f39d241127997aecfa0a96.png) |
+| אנרכיה                     | :ancomheart:                  | ![](DIR/b0be9276b02f1a3a9aeac683c7226783eb49a118.png) |
+| אנרכיה                     | :antifa:                      | ![](DIR/e05b5ff6ba3cfad1eb5846196395de34e1118e74.png) |
+| אנרכיה                     | :blocblob:                    | ![](DIR/aec5aca568b0e5027bcb59ee4247b468de78109c.png) |
+| אנרכיה                     | :ecoanarchism:                | ![](DIR/b60be118cce8c8392838fe5dde23982a50aaf999.png) |
+| אנרכיה                     | :ecoanarchism_heart:          | ![](DIR/791918b7767657d2e2c173f42c32fa38e6185e46.png) |
+| אנרכיה                     | :jewish_anarchism:            | ![](DIR/6e2868aa834803e046764e55f6de53d178547b84.png) |
