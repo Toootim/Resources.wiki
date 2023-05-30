@@ -8,7 +8,8 @@
 - [מסטודון](https://joinmastodon.org/) היא רשת חברתית מבוזרת, שתווותים הוא רק מופע (שרת) אחד מתוכה. מסטודון בעצמה היא חלק מפרוייקט גדול עוד יותר, של רשתות מבוזרות שיכולות לדבר אחת עם השניה, שנקרא לפעמים "הפדרציה" ולפעמים "פדיברס". נשמע קצת מסובך ? אם זו הפעם הראשונה שלכם פה,  רוב הסיכויים שלא שמעתם בכלל על הפדיברס אלא רק על מסטודון. בשני משפטים: תארו לעצמכם שכל הרשתות החברתיות שאתן מכירות, מפייסבוק דרך טוויטר, רדיט אינסטגרם ועד ליוטיוב וכו' היו מחוברות. מגניב, לא? המשמעות היא שחלק מהתוכן בתווותים מגיע בכלל מרשתות אחרות. לקסם הזה אחראים 4 פרוטוקולים שאחד מהם נקרא ActivityPub אבל זה לא יהיה במבחן
 
   <ul dir="rtl">
-    <li> <a href="https://digitalwords.net/tech/fediverse/">joinfediverse.wiki</a>המבוא של יודה רונן לפדיברס (אחת משלנו!)</li>
+    <li> <a href="https://jointhefediverse.net/"> נקודת הפתיחה</a> הכי טובה שראינו עד כה</li>
+    <li> <a href="https://digitalwords.net/tech/fediverse/">המבוא של יודה רונן לפדיברס</a>  (אחת משלנו!)</li>
     <li> <a href="https://joinfediverse.wiki/Main_Page/Fancy">joinfediverse.wiki</a> (ויקי בכמה שפות)</li>
     <li> <a href="https://fediverse.info/">fediverse.info </a>.(פשוט יותר להבנה) </li>
     <li> <a href="https://fedi.tips/">Fedi.Tips</a> מדריך לא רשמי לפדיברס, ופשוט עוד יותר להבנה - וטיפים למשתמשות חדש
@@ -63,7 +64,6 @@
 ## התמצאות בפדרציה
 <img align="center" width="787" alt="ממשק ווב מלא בעברית" src="https://user-images.githubusercontent.com/33288162/203162607-4d40ddf6-d556-4866-b203-c8e5546d2314.png">
 
-
 - יש לך שני פידים פומביים בכל שרת (והם באמת תלויים בשרת שאת נמצאת עליו): ה"פידרציה" או "הפיד הכללי" (federated timeline) מראה את כל החיצרוצים שהשרת שלך מכיר, שזה בעיקר כל מי שכל משתמשות השרת עוקבות אחריו, והפיד המקומי (local timeline) שכולל רק חצרוצים (פומביים) של מי שמשתמשת איתך באותו שרת. בפידים הפומביים לא רואים בדרך כלל חיצרוצים שהם תגובה לחיצרוץ אחר (אבל אם זה תגובה עצמית של מישהי, דווקא כן, למעט אם היא סומנה ברמת פרטיות). 
 
 - בפידים לא רואות מספר חיבובים (כוכבים) או הידהודים (שיתופים) על הסטטוסים – זה בכוונה, כדי שתחליטי לבד אם את אוהבת, בלי לחץ חברתי. אפשר ללחוץ על גוף הסטטוס כדי לפתוח אותו בטור הימני ולראות עוד מידע, כולל חיבובים והידהודים.
@@ -86,7 +86,7 @@
   <li><a href="https://fedidb.org/network/">FediDB</a></li>
 <p>
 <p>ספציפיים למסטודון
- <li><a href="Server Directory : https://instances.social/"> Instances.Social</a> </li>
+ <li><a href="https://instances.social/"> Instances.Social Server Directory</a></li>
  <li><a href="https://umap.openstreetmap.fr/en/map/mastodon-near-me_828094#7/30.974/36.277">Mastodon Near Me מפת</a></li> 
 </ul>
 
@@ -94,7 +94,7 @@
 <ul>
   <li><a href="https://fediverse.party/en/portal/servers/"> רשימה בתוך Fediverse Party </a></li>
   <li><a href="https://joinfediverse.wiki/Local_instances/"> רשימה בתוך הויקי של joinfediverse</a></li>
-  <li><a href="https://fedi.garden/">חלוקה לפי נושאים, אזורים, שפות וסוגי שרתים. שרתים קטנים ובינוניים שהתחייבו לעמוד במספר תנאים</a></li>
+   <li><a href="https://fedi.garden/">Fedi Garden</a> חלוקה לפי נושאים, אזורים, שפות וסוגי שרתים. שרתים קטנים ובינוניים שהתחייבו לעמוד במספר תנאים</li>
 </ul>
 
 ## דברים שיכולים לעזור בהתחלה
@@ -110,23 +110,21 @@
 
 ## מדריכים למתחילים 
   
-  המדריכים האלו (לרוב) מושקעים יותר מהדף שלנו, מתעדכנים יותר, וכתובים היטב
+  המדריכים האלו (לרוב) מושקעים יותר מהדף שלנו, מתעדכנים יותר, או כתובים היטב
 <ul>
-  <li><a href="https://youtu.be/KhNsUhkq9-w">סדנת המתחילים של יובל טליה</a> (אחת משלנו!) ביוטיוב
-  <li> <a href="https://digitalwords.net/tech/fediverse/">joinfediverse.wiki</a>המבוא של יודה רונן לפדיברס (אחת משלנו!)</li>
-  <li><a href="https://internet-israel.com/%d7%97%d7%93%d7%a9%d7%95%d7%aa-%d7%90%d7%99%d7%a0%d7%98%d7%a8%d7%a0%d7%98/%d7%9e%d7%a1%d7%98%d7%95%d7%93%d7%95%d7%9f-%d7%9e%d7%91%d7%95%d7%90/">המבוא של רן בר-זיק</a></li> עוד אחד משלנו !
+  <li><a href="https://youtu.be/KhNsUhkq9-w">סדנת המתחילים של יובל טליה</a> (אחת משלנו!) ביוטיוב</li> 
+  <li><a href="https://digitalwords.net/tech/fediverse/">המבוא של יודה רונן</a>לפדיברס (אחת משלנו!)</li> 
+  <li><a href="https://internet-israel.com/%d7%97%d7%93%d7%a9%d7%95%d7%aa-%d7%90%d7%99%d7%a0%d7%98%d7%a8%d7%a0%d7%98/%d7%9e%d7%a1%d7%98%d7%95%d7%93%d7%95%d7%9f-%d7%9e%d7%91%d7%95%d7%90/">המבוא של רן בר-זיק</a>עוד אחד משלנו !</li> 
   <li><a href="https://axbom.com/mastodon-guide/"> המדריך של Axbom  </a></li>
-  <li><a href="https://fedi.tips/mastodon-and-the-fediverse-beginners-start-here/">   (העמוד למתחילים ב) Fedi.Tips</a></li>
+  <li><a href="https://fedi.tips/mastodon-and-the-fediverse-beginners-start-here/">(העמוד למתחילים ב) Fedi.Tips</a></li>
   <li><a href="https://github.com/joyeusenoelle/GuideToMastodon/"> המדריך של joyeusenoelle </a></li>
   <li><a href="https://joinfediverse.wiki/Category:Beginners_guide">Category:Beginners guide בתוך הויקי של joinfediverse</a></li>
   <li><a href="https://fedi.guide/">Fediverse Guide</a></li>
-  </li>
 </ul>
   
 ## מצאת טעות? יש לך הצעה לשיפור או לתוספת?
 
 ממש נשמח לדעת מזה! הכי טוב הצעות לעריכה כאן, אם אתם יודעים לעשות את זה, או פשוט חיצרוץ אל <span dir="ltr">[@admin@tooot.im](https://tooot.im/@admin)</span>. תודה מראש!
-
 
 ## רשיון
 
