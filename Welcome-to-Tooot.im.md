@@ -4,19 +4,18 @@
 קבלו 🍓 !
 
 דברים שכדאי לדעת (מנוסח בלשון אשה על פי רוב, אבל פונה לכל המגדרים):
-  
 
-- [מסטודון](https://joinmastodon.org/) היא רשת חברתית מבוזרת, שתווותים הוא רק מופע (שרת) אחד מתוכה. מסטודון בעצמה היא חלק מפרוייקט גדול עוד יותר, של רשתות מבוזרות שיכולות לדבר אחת עם השניה, שנקרא לפעמים "הפדרציה" ולפעמים "פדיברס". פרטים נוספים:
+- [מסטודון](https://joinmastodon.org/) היא רשת חברתית מבוזרת, שתווותים הוא רק מופע (שרת) אחד מתוכה. מסטודון בעצמה היא חלק מפרוייקט גדול עוד יותר, של רשתות מבוזרות שיכולות לדבר אחת עם השניה, שנקרא לפעמים "הפדרציה" ולפעמים "פדיברס". נשמע קצת מסובך ? אם זו הפעם הראשונה שלכם פה,  רוב הסיכויים שלא שמעתם בכלל על הפדיברס אלא רק על מסטודון. בשני משפטים: תארו לעצמכם שכל הרשתות החברתיות שאתן מכירות, מפייסבוק דרך טוויטר, רדיט אינסטגרם ועד ליוטיוב וכו' היו מחוברות. מגניב, לא? המשמעות היא שחלק מהתוכן בתווותים מגיע בכלל מרשתות אחרות. לקסם הזה אחראים 4 פרוטוקולים שאחד מהם נקרא ActivityPub אבל זה לא יהיה במבחן
 
   <ul dir="rtl">
+    <li> <a href="https://digitalwords.net/tech/fediverse/">joinfediverse.wiki</a>המבוא של יודה רונן לפדיברס (אחת משלנו!)</li>
     <li> <a href="https://joinfediverse.wiki/Main_Page/Fancy">joinfediverse.wiki</a> (ויקי בכמה שפות)</li>
     <li> <a href="https://fediverse.info/">fediverse.info </a>.(פשוט יותר להבנה) </li>
     <li> <a href="https://fedi.tips/">Fedi.Tips</a> מדריך לא רשמי לפדיברס, ופשוט עוד יותר להבנה - וטיפים למשתמשות חדש
     <li> <a href="https://fediverse.party">fediverse.party</a> מדריך שירותים ואפליקציות נוסף</li>
   </ul>
-       
-  לחיפוש שרתים ומשתמשים, ראו בהמשך
 
+  לחיפוש שרתים ומשתמשים, ראו בהמשך
 
 - כל משתמשת מחוברת לשרת אחד, אבל כל שרת מחובר להרבה שרתים אחרים. תווותים מחובר למאות שרתים אחרים כרגע. כל אינטראקציה שלך כמשתמשת עוברת דרך שרת הבית שלך.(זה קצת כמו אימייל - יש מלא שרתים, ולכל משתמשת יש את השם שלה בשרת שלה אבל צריך גם להוסיף את שם השרת כדי להגיע אליה - אני למשל
       <span dir="ltr">[@admin@tooot.im](https://tooot.im/@admin)</span> - כלומר admin בשרת [tooot.im](https://tooot.im))
@@ -49,7 +48,6 @@
   חלק לא מבוטל מהשרתים מוקדשים מראש לנושאים מסויימים. אפשר לחפש דברים שמעניינים אתכם בקישורים שבחלק "איך למצוא שרתים מעניינים" למטה, ואז להיכנס לחלק הפומבי שלהם, שקיים בכל שרת מסטודון ובחלק משרתי הרשתות האחרות. במסטודון הכתובת מסתיימת ב /about
  למשל, אצלנו העמוד נמצא ב [דף "אודות שרת זה"](https://tooot.im/about)
 
-
 ## איך לחצרץ (לכתוב פוסט) 
 
 - יש לך עד 500 תווים לכל סטטוס אבל ממש לא חובה להשתמש בכולם.
@@ -61,9 +59,6 @@
 - אם את נתקלת בתוכן שלא מכבד את חוקי ה- CW/NSFW או כל תוכן אחר שנראה לך ממש לא במקום, אלים, פוגעני וכו' - אנא דווחי עליו! רצוי גם אם עוקבים אחריך חשבונות שנראים כמו בוטים טורדניים, ובכלל אם קורה כל דבר שנראה לך צריך אולי התערבות מנהלית. אפשר ללחוץ על השלוש נקודות מתחת לחיצרוץ או על השלושה פסים בפרופיל כדי להגיע לאפשרות הדיווח. מנהלי השרת מקבלים התראות על דיווחים, אבל אם זה נראה לך דחוף במיוחד, תכתבי אל מנהלי השרת 
 (בתווותים אלו, שנדע על זה מיד. (אפשר גם סטטוס פרטי כמובן
 ניתן לפנות אלינו דרך יוזר  האדמיניה (כתוב למטה) או דרץ ציון התגית #אדמיןתותים. מנהלי הקהילה רשומים בפרופיל של יוזר האדמיניה
-
-
-
 
 ## התמצאות בפדרציה
 <img align="center" width="787" alt="ממשק ווב מלא בעברית" src="https://user-images.githubusercontent.com/33288162/203162607-4d40ddf6-d556-4866-b203-c8e5546d2314.png">
@@ -83,25 +78,23 @@
 - אם פתחת את הפרופיל של מישהי משרת אחר ואת רוצה לעקוב אחריה, אפשר או לקחת את הכתובת של הפרופיל שלה מהדפדפן, להכניס בחיפוש אצלך בשרת הבית, וככה לפתוח שם את הפרופיל ולעקוב – או ללחוץ על כפתור Remote Follow. אז תתבקשי להקליד את שם היוזר המלא שלך, כולל שרת (למשל @awesome@tooot.im) ואז תגיעי לעמוד בשרת הבית שלך בו תתבקשי לאשר שאת רוצה לעקוב.
 
 ## איך למצוא שרתים מעניינים
-רשימות שרתים ומפות, ברות חיפוש :
+
+### רשימות שרתים ומפות, ברות חיפוש :
 <ul>
   <li><a href="https://fediverse.observer/"> הרשימה של Fediverse.Observer</a> מכילה אינדקס ומפה שניתן לחפש בהם שרתים לפי כל מיני פרמטרים) המפה נמצאת תחת <a href="https://fediverse.observer/map"></a> כאן </li>
-  <li><a href="https://www.fediverse.to/"> To the fediverse !</a></li>
+  <li><a href="https://www.fediverse.to/"> To the fediverse!</a></li>
   <li><a href="https://fedidb.org/network/">FediDB</a></li>
-  <li><a href="https://umap.openstreetmap.fr/en/map/mastodon-near-me_828094#7/30.974/36.277">Mastodon Near Me מפת</a> </li>
 <p>
 <p>ספציפיים למסטודון
- <li>
-  <a href="Server Directory : https://instances.social/"> Instances.Social</a> 
- </li> 
+ <li><a href="Server Directory : https://instances.social/"> Instances.Social</a> </li>
+ <li><a href="https://umap.openstreetmap.fr/en/map/mastodon-near-me_828094#7/30.974/36.277">Mastodon Near Me מפת</a></li> 
 </ul>
 
-אינדקסים נושאיים
+### אינדקסים נושאיים או גיאוגרפיים
 <ul>
-  <li><a href="https://fediverse.party/en/portal/servers/"> רשימה בתוך Fediverse Party </a>
-  </li>
-  <li><a href="https://joinfediverse.wiki/Local_instances/"> רשימה בתוך הויקי של joinfediverse</a>
-  </li>
+  <li><a href="https://fediverse.party/en/portal/servers/"> רשימה בתוך Fediverse Party </a></li>
+  <li><a href="https://joinfediverse.wiki/Local_instances/"> רשימה בתוך הויקי של joinfediverse</a></li>
+  <li><a href="https://fedi.garden/">חלוקה לפי נושאים, אזורים, שפות וסוגי שרתים. שרתים קטנים ובינוניים שהתחייבו לעמוד במספר תנאים</a></li>
 </ul>
 
 ## דברים שיכולים לעזור בהתחלה
@@ -117,15 +110,16 @@
 
 ## מדריכים למתחילים 
   
-  המדריכים האלו מושקעים יותר מהדף שלנו, מתעדכנים יותר, וכתובים היטב
+  המדריכים האלו (לרוב) מושקעים יותר מהדף שלנו, מתעדכנים יותר, וכתובים היטב
 <ul>
-  <li><a href="https://internet-israel.com/%d7%97%d7%93%d7%a9%d7%95%d7%aa-%d7%90%d7%99%d7%a0%d7%98%d7%a8%d7%a0%d7%98/%d7%9e%d7%a1%d7%98%d7%95%d7%93%d7%95%d7%9f-%d7%9e%d7%91%d7%95%d7%90/">המבוא של רן בר-זיק</a></li>
+  <li><a href="https://youtu.be/KhNsUhkq9-w">סדנת המתחילים של יובל טליה</a> (אחת משלנו!) ביוטיוב
+  <li> <a href="https://digitalwords.net/tech/fediverse/">joinfediverse.wiki</a>המבוא של יודה רונן לפדיברס (אחת משלנו!)</li>
+  <li><a href="https://internet-israel.com/%d7%97%d7%93%d7%a9%d7%95%d7%aa-%d7%90%d7%99%d7%a0%d7%98%d7%a8%d7%a0%d7%98/%d7%9e%d7%a1%d7%98%d7%95%d7%93%d7%95%d7%9f-%d7%9e%d7%91%d7%95%d7%90/">המבוא של רן בר-זיק</a></li> עוד אחד משלנו !
   <li><a href="https://axbom.com/mastodon-guide/"> המדריך של Axbom  </a></li>
   <li><a href="https://fedi.tips/mastodon-and-the-fediverse-beginners-start-here/">   (העמוד למתחילים ב) Fedi.Tips</a></li>
   <li><a href="https://github.com/joyeusenoelle/GuideToMastodon/"> המדריך של joyeusenoelle </a></li>
   <li><a href="https://joinfediverse.wiki/Category:Beginners_guide">Category:Beginners guide בתוך הויקי של joinfediverse</a></li>
   <li><a href="https://fedi.guide/">Fediverse Guide</a></li>
-  <li><a href="https://youtu.be/KhNsUhkq9-w">סדנת המתחילים של יובל טליה</a> (אחת משלנו!) ביוטיוב
   </li>
 </ul>
   

@@ -78,10 +78,9 @@
 - https://sloth.run 
 שרת קטנטן נסיוני, מריץ Calckey, עם מודרציה (גם) בעברית. לחובבי עצלנים אך לא רק.
 
-#### שרתי פדיברס מסוגים אחרים
-- https://even.tooot.im
-
-https://even.tooot.im
-
+#### שרתי פדיברס מסוגים אחרים אצלנו בדומיין
+- https://even.tooot.im לארגון אירועים
+- https://khir.tooot.im בלוגים
+- https://krem.tooot.im בלוגים
 
 </div>
