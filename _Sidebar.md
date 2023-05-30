@@ -18,7 +18,7 @@
 
 [טבלת אמוג'י מותקנים על השרת](Toootim-emoji-report-GFM)
 
-[אותן הטבלאות אבל ברות חיפוש](Thttps://toootim.github.io/Resources/Tooot.im%20report.html)
+[אותן הטבלאות אבל ברות חיפוש](https://toootim.github.io/Resources/Tooot.im%20report.html)
 ### תרומות לתחזוקת תווות.ים
 
 פטריאון - [https://www.patreon.com/toootim](https://www.patreon.com/toootim)
