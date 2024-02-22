@@ -18,7 +18,7 @@ Our Resources repository README. md file is [here](../)
 
 [כמה שרתים נחמדים](instances)
 
-[כללי-הקהילה-ומידע-נוסף](%D7%9B%D7%9C%D7%9C%D7%99-%D7%94%D7%A7%D7%94%D7%99%D7%9C%D7%94-%D7%95%D7%9E%D7%99%D7%93%D7%A2-%D7%A0%D7%95%D7%A1%D7%A3)
+[כללי-הקהילה-ומידע-נוסף](https://tooot.im/about)
 
 </div>
 
