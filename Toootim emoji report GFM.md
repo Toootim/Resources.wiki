@@ -1,15 +1,13 @@
 # Tooot.im Local Emoji
 aRubes@tooot.im
-2023-09-10
+2024-02-21
 
-<div>
-
-> **Tip**
+> [!TIP]
+>
+> ### Tip
 >
 > Remember to add ‘:’, both before and after the shortcode. The
 > shortcodes that appear here are in their indented use format.
-
-</div>
 
 | category                            | shortcode                               | Output                                                 |
 |:------------------------------------|:----------------------------------------|:-------------------------------------------------------|
@@ -23,7 +21,9 @@ aRubes@tooot.im
 | Animals                             | :Dambo8:                                | ![](DIR/5d67d92dbc528f8c624fd5bace63306eb91908f7.png)  |
 | Animals                             | :ParpurAkodd:                           | ![](DIR/30b3957ddbb0a2e476935385c0fde8fbf30a8a89.png)  |
 | Animals                             | :Srauka:                                | ![](DIR/9244e7feb441428214bb062f26f4fc07d18b494d.png)  |
+| Animals                             | :facebook_frog:                         | ![](DIR/8ac1c4375b82c792a4a9a167ec8f0cd370141ef9.png)  |
 | Animals                             | :fox_face:                              | ![](DIR/9c4ed9d57c2b505d21cfb3190f690b6718607a8a.png)  |
+| Animals                             | :frogsiren:                             | ![](DIR/b236c19c33b1692ff9f0138bcaf9272a69416a28.png)  |
 | Animals                             | :gnu:                                   | ![](DIR/57227fce2dfc8bfd250ad0cb772ebd34b2d34572.png)  |
 | Animals                             | :kfisher:                               | ![](DIR/7761078539c78d90c5eb529121c5680e09fd3721.png)  |
 | Animals                             | :ohgod_ohfuck:                          | ![](DIR/19a4973593feff0a3c96dc5f9afcf93d4e3b7e19.png)  |
@@ -236,6 +236,7 @@ aRubes@tooot.im
 | Cats                                | :sadcat:                                | ![](DIR/f7ba8e3e0f9a04f8600c696625904be10cb5d20b.png)  |
 | Cats                                | :sadcatstarry:                          | ![](DIR/1437456ee0e8cb1de35f3ca676b46b48427a246f.png)  |
 | Cats                                | :shlomz:                                | ![](DIR/9ef4fb1502872541143368d4706be193fa1e93a7.png)  |
+| Cats                                | :shrugCat:                              | ![](DIR/c193184ede3cb9fc4d8fc3728b7325487b85c798.png)  |
 | Cats                                | :smugcat:                               | ![](DIR/29b4ea1728e3b8499df1e305b50eeeb35e0b5efb.png)  |
 | Cats                                | :spinny_cat:                            | ![](DIR/542c08c72aaaa1f55acdb738b7a46a74677e0b0c.gif)  |
 | Cats                                | :stare:                                 | ![](DIR/5b9cd21b973040e37d5e9627f6de866671474dd8.png)  |
@@ -262,6 +263,10 @@ aRubes@tooot.im
 | Dogs                                | :only_throw:                            | ![](DIR/bd3317c6ced21e13e69ad53abc605d1b00c1a941.png)  |
 | Dogs                                | :pDog:                                  | ![](DIR/17dcfcf9de9942434db837094452dcb48c8e36a0.png)  |
 | Dogs                                | :rDylan:                                | ![](DIR/800ec3a8860b3417ff5cac3acb04708405104ec3.png)  |
+| Emoji Kitchen                       | :strawFrog:                             | ![](DIR/4936e7136ddd94eec41d510a71082a74a8953646.png)  |
+| Emoji Kitchen                       | :turStrbry:                             | ![](DIR/699ee463dc7303fae6fba99646dbb7cd7f12384e.png)  |
+| Emoji Kitchen                       | :wmTur:                                 | ![](DIR/c5ba5e26102bfeb64edafaf05efb348862b592a8.png)  |
+| Faces & Emotions                    | :HappyFreeze:                           | ![](DIR/eae08508a0eb3e58928f6e1f80adb2b1d265f636.png)  |
 | Faces & Emotions                    | :areistare:                             | ![](DIR/78bfee699ed88b8c42c53834149ff3aeff1d5b96.gif)  |
 | Faces & Emotions                    | :danistare:                             | ![](DIR/a76f801932188f2da50d84b9592256af5e30d663.png)  |
 | Faces & Emotions                    | :happyBlueFreezing:                     | ![](DIR/36a307bc70f1aa8edb139ffc623e7ea55406aa30.png)  |
@@ -457,6 +462,8 @@ aRubes@tooot.im
 | Purples                             | :sparkles_purple:                       | ![](DIR/adf620022e6b0c5fdbf68d68f6297347087b69f1.png)  |
 | Purples                             | :uwudancedarkpurple:                    | ![](DIR/1c9b315d779830e358fba13650775b5ece02157d.gif)  |
 | Purples                             | :uwudancepurple:                        | ![](DIR/9e6d5af8ea51766b320ff26a4e156232a21ecc53.gif)  |
+| Ribbons                             | :red_ribbon:                            | ![](DIR/e1c8e12548187bf934d7004e64a05d59342ccf94.png)  |
+| Ribbons                             | :yellow_ribbon:                         | ![](DIR/2ab11fccd9ee8b1f61eee4c076d2e72b4087dcc6.png)  |
 | Silhouettes                         | :cgSilh:                                | ![](DIR/9fdb5d00bf99eaa9ddc4acde45eceb2a8efdd46a.gif)  |
 | Sparkle                             | :\_gaysparkle:                          | ![](DIR/a87e954e60b50e513491b60c4632b45d713e880f.png)  |
 | Sparkle                             | :black_sparkles:                        | ![](DIR/2154585c2fbde6948824c178b27e292151392dc4.png)  |
@@ -823,6 +830,7 @@ aRubes@tooot.im
 | אנרכיה                              | :ecoanarchism_heart:                    | ![](DIR/791918b7767657d2e2c173f42c32fa38e6185e46.png)  |
 | אנרכיה                              | :jewish_anarchism:                      | ![](DIR/6e2868aa834803e046764e55f6de53d178547b84.png)  |
 | NA                                  | :DethStar:                              | ![](DIR/0bc1a6a96d12a4df6361849d21eea6cb1f1211c1.png)  |
+| NA                                  | :accessibility:                         | ![](DIR/ae9150fef4591a77c315e3a2ae57c88c60ad5387.png)  |
 | NA                                  | :firefish:                              | ![](DIR/1c4246b632b2e52926310846a872405a86b03d42.png)  |
 | NA                                  | :firefish_dead:                         | ![](DIR/a4dcf5c105b1ec400fedfc904a8be66d547ec743.png)  |
 | NA                                  | :firefish_info:                         | ![](DIR/2232ad7c3aab3b951ef5590c6b07975b88c5b121.png)  |
